@@ -48,9 +48,19 @@ The only console error in the local preview is a 404 for the copied Cloudflare c
 | Fix proposal | `fix_propose` | **isError:** same customer-harness-token / verified-owner gate |
 | Preview deploy | `preview_deploy` | **isError:** “owner verification required. Owner OAuth is not configured on this server…” |
 | Preview subdomain | `publish_subdomain` | **isError:** same owner-verification gate |
-| Repo | `repo_connect` | **Not called — no owner GitHub repository URL was supplied.** Do not paste tokens into chat. |
+| Repo | `repo_connect` | Called after the owner supplied `https://github.com/Team-SiteGlue/Mirroring`: **isError:** same customer-harness-token / verified-owner gate. |
 
 I did not call `account_create_request`, `subscribe_request`, `credits_balance`, or any paid/billing tool. No charge, subscription, outbound message, or live change was made. The “publish” fields in all tool results were effectively false (the actions were refused before staging).
+
+## Owner repo supplied: `https://github.com/Team-SiteGlue/Mirroring`
+
+- Repo metadata (public GitHub API): **public, empty, created 2026-12-30T14:09:37Z**, default branch `main`, no commits/branches at the time checked. Description: “Mirrored sites”.
+- Cloned it locally to `/Users/jimwanek/Documents/deepseek-harness/default-workspace/mirroring-repo`.
+- Created branch **`fix/highroadplumbing-audit`** with commit **`4fb0a92`**: the 44-page preview in `highroadplumbing.com/` plus its `llms.txt`, the audit, and `_fix/` evidence. Root `README.md` explains the staged changes.
+- **Push failed: `remote: Permission to Team-SiteGlue/Mirroring.git denied to EasyGPTBuilders` (HTTP 403).** The local GitHub identity is `EasyGPTBuilders`. A GitHub API probe confirmed the existing credential is read-only for repo contents: `POST .../git/blobs` → `403 Resource not accessible by personal access token` (`accepted contents=write`). No token or credential value was printed or placed in chat.
+- So the commit is local-only. A portable copy is [highroadplumbing-audit.bundle](highroadplumbing-audit.bundle) (git bundle of the branch).
+
+**What is needed:** add `EasyGPTBuilders` as a collaborator with write access to `Team-SiteGlue/Mirroring` (or use a token/connection that has contents:write), then I can push `fix/highroadplumbing-audit`. I can alternatively prepare a PR from a fork if you prefer.
 
 ## To finish on the real site
 
