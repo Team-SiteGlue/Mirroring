@@ -1,0 +1,2273 @@
+{
+ "base": "http://127.0.0.1:4784",
+ "at": "2026-12-30T16:17:15.417Z",
+ "viewports": {
+  "mobile": {
+   "/": {
+    "top_cookie": {
+     "W": 390,
+     "H": 844,
+     "cookie": {
+      "x": 0,
+      "y": 744,
+      "w": 390,
+      "h": 100
+     },
+     "dock": {
+      "x": 0,
+      "y": 581,
+      "w": 390,
+      "h": 144
+     },
+     "ctas": [
+      {
+       "label": "Reject",
+       "rect": {
+        "x": 17,
+        "y": 787,
+        "w": 172,
+        "h": 44
+       }
+      },
+      {
+       "label": "OK",
+       "rect": {
+        "x": 201,
+        "y": 787,
+        "w": 172,
+        "h": 44
+       }
+      },
+      {
+       "label": "Call (720) 263-1345",
+       "rect": {
+        "x": 20,
+        "y": 494,
+        "w": 193,
+        "h": 45
+       }
+      },
+      {
+       "label": "Send us a note",
+       "rect": {
+        "x": 20,
+        "y": 549,
+        "w": 158,
+        "h": 49
+       }
+      },
+      {
+       "label": "",
+       "rect": {
+        "x": 325,
+        "y": 591,
+        "w": 55,
+        "h": 52
+       }
+      },
+      {
+       "label": "",
+       "rect": {
+        "x": 325,
+        "y": 663,
+        "w": 55,
+        "h": 52
+       }
+      }
+     ],
+     "candidates": {
+      "above_dock_right": {
+       "candidate": {
+        "x": 318,
+        "y": 513,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left": {
+       "candidate": {
+        "x": 16,
+        "y": 676,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": [
+        {
+         "label": "",
+         "rect": {
+          "x": 0,
+          "y": 581,
+          "w": 390,
+          "h": 144
+         },
+         "z": "9999"
+        }
+       ]
+      },
+      "bottom_left_16": {
+       "candidate": {
+        "x": 16,
+        "y": 772,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [
+        {
+         "label": "Reject",
+         "rect": {
+          "x": 17,
+          "y": 787,
+          "w": 172,
+          "h": 44
+         }
+        }
+       ],
+       "fixedHits": [
+        {
+         "label": "We use cookies. Privacy Policy Reject OK",
+         "rect": {
+          "x": 0,
+          "y": 744,
+          "w": 390,
+          "h": 100
+         },
+         "z": "9999999"
+        }
+       ]
+      },
+      "bottom_right_16": {
+       "candidate": {
+        "x": 318,
+        "y": 772,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [
+        {
+         "label": "OK",
+         "rect": {
+          "x": 201,
+          "y": 787,
+          "w": 172,
+          "h": 44
+         }
+        }
+       ],
+       "fixedHits": [
+        {
+         "label": "We use cookies. Privacy Policy Reject OK",
+         "rect": {
+          "x": 0,
+          "y": 744,
+          "w": 390,
+          "h": 100
+         },
+         "z": "9999999"
+        }
+       ]
+      }
+     }
+    },
+    "bottom_cookieHidden": {
+     "W": 390,
+     "H": 844,
+     "cookie": null,
+     "dock": {
+      "x": 0,
+      "y": 621,
+      "w": 390,
+      "h": 144
+     },
+     "ctas": [
+      {
+       "label": "Call (720) 263-1345",
+       "rect": {
+        "x": 20,
+        "y": 494,
+        "w": 193,
+        "h": 45
+       }
+      },
+      {
+       "label": "Send us a note",
+       "rect": {
+        "x": 20,
+        "y": 549,
+        "w": 158,
+        "h": 49
+       }
+      },
+      {
+       "label": "",
+       "rect": {
+        "x": 325,
+        "y": 631,
+        "w": 55,
+        "h": 52
+       }
+      },
+      {
+       "label": "",
+       "rect": {
+        "x": 325,
+        "y": 703,
+        "w": 55,
+        "h": 52
+       }
+      }
+     ],
+     "candidates": {
+      "above_dock_right": {
+       "candidate": {
+        "x": 318,
+        "y": 553,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left": {
+       "candidate": {
+        "x": 16,
+        "y": 772,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left_16": {
+       "candidate": {
+        "x": 16,
+        "y": 772,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_right_16": {
+       "candidate": {
+        "x": 318,
+        "y": 772,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      }
+     }
+    },
+    "bottom_scroll_cookieHidden": {
+     "W": 390,
+     "H": 844,
+     "cookie": null,
+     "dock": {
+      "x": 0,
+      "y": 621,
+      "w": 390,
+      "h": 144
+     },
+     "ctas": [
+      {
+       "label": "Contact",
+       "rect": {
+        "x": 20,
+        "y": 316,
+        "w": 162,
+        "h": 32
+       }
+      },
+      {
+       "label": "",
+       "rect": {
+        "x": 325,
+        "y": 631,
+        "w": 55,
+        "h": 52
+       }
+      },
+      {
+       "label": "",
+       "rect": {
+        "x": 325,
+        "y": 703,
+        "w": 55,
+        "h": 52
+       }
+      }
+     ],
+     "candidates": {
+      "above_dock_right": {
+       "candidate": {
+        "x": 318,
+        "y": 553,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left": {
+       "candidate": {
+        "x": 16,
+        "y": 772,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left_16": {
+       "candidate": {
+        "x": 16,
+        "y": 772,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_right_16": {
+       "candidate": {
+        "x": 318,
+        "y": 772,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": [
+        {
+         "label": "Scroll to Top",
+         "rect": {
+          "x": 329,
+          "y": 783,
+          "w": 32,
+          "h": 32
+         },
+         "z": "99"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "/contact/": {
+    "top_cookie": {
+     "W": 390,
+     "H": 844,
+     "cookie": {
+      "x": 0,
+      "y": 744,
+      "w": 390,
+      "h": 100
+     },
+     "dock": {
+      "x": 0,
+      "y": 581,
+      "w": 390,
+      "h": 144
+     },
+     "ctas": [
+      {
+       "label": "Reject",
+       "rect": {
+        "x": 17,
+        "y": 787,
+        "w": 172,
+        "h": 44
+       }
+      },
+      {
+       "label": "OK",
+       "rect": {
+        "x": 201,
+        "y": 787,
+        "w": 172,
+        "h": 44
+       }
+      },
+      {
+       "label": "(720) 263-1345",
+       "rect": {
+        "x": 20,
+        "y": 450,
+        "w": 223,
+        "h": 50
+       }
+      },
+      {
+       "label": "(720) 263-1345",
+       "rect": {
+        "x": 173,
+        "y": 705,
+        "w": 168,
+        "h": 47
+       }
+      },
+      {
+       "label": "",
+       "rect": {
+        "x": 325,
+        "y": 591,
+        "w": 55,
+        "h": 52
+       }
+      },
+      {
+       "label": "",
+       "rect": {
+        "x": 325,
+        "y": 663,
+        "w": 55,
+        "h": 52
+       }
+      }
+     ],
+     "candidates": {
+      "above_dock_right": {
+       "candidate": {
+        "x": 318,
+        "y": 513,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left": {
+       "candidate": {
+        "x": 16,
+        "y": 676,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": [
+        {
+         "label": "",
+         "rect": {
+          "x": 0,
+          "y": 581,
+          "w": 390,
+          "h": 144
+         },
+         "z": "9999"
+        }
+       ]
+      },
+      "bottom_left_16": {
+       "candidate": {
+        "x": 16,
+        "y": 772,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [
+        {
+         "label": "Reject",
+         "rect": {
+          "x": 17,
+          "y": 787,
+          "w": 172,
+          "h": 44
+         }
+        }
+       ],
+       "fixedHits": [
+        {
+         "label": "We use cookies. Privacy Policy Reject OK",
+         "rect": {
+          "x": 0,
+          "y": 744,
+          "w": 390,
+          "h": 100
+         },
+         "z": "9999999"
+        }
+       ]
+      },
+      "bottom_right_16": {
+       "candidate": {
+        "x": 318,
+        "y": 772,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [
+        {
+         "label": "OK",
+         "rect": {
+          "x": 201,
+          "y": 787,
+          "w": 172,
+          "h": 44
+         }
+        }
+       ],
+       "fixedHits": [
+        {
+         "label": "We use cookies. Privacy Policy Reject OK",
+         "rect": {
+          "x": 0,
+          "y": 744,
+          "w": 390,
+          "h": 100
+         },
+         "z": "9999999"
+        }
+       ]
+      }
+     }
+    },
+    "bottom_cookieHidden": {
+     "W": 390,
+     "H": 844,
+     "cookie": null,
+     "dock": {
+      "x": 0,
+      "y": 621,
+      "w": 390,
+      "h": 144
+     },
+     "ctas": [
+      {
+       "label": "(720) 263-1345",
+       "rect": {
+        "x": 20,
+        "y": 450,
+        "w": 223,
+        "h": 50
+       }
+      },
+      {
+       "label": "(720) 263-1345",
+       "rect": {
+        "x": 173,
+        "y": 705,
+        "w": 168,
+        "h": 47
+       }
+      },
+      {
+       "label": "",
+       "rect": {
+        "x": 325,
+        "y": 631,
+        "w": 55,
+        "h": 52
+       }
+      },
+      {
+       "label": "",
+       "rect": {
+        "x": 325,
+        "y": 703,
+        "w": 55,
+        "h": 52
+       }
+      }
+     ],
+     "candidates": {
+      "above_dock_right": {
+       "candidate": {
+        "x": 318,
+        "y": 553,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left": {
+       "candidate": {
+        "x": 16,
+        "y": 772,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left_16": {
+       "candidate": {
+        "x": 16,
+        "y": 772,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_right_16": {
+       "candidate": {
+        "x": 318,
+        "y": 772,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      }
+     }
+    },
+    "bottom_scroll_cookieHidden": {
+     "W": 390,
+     "H": 844,
+     "cookie": null,
+     "dock": {
+      "x": 0,
+      "y": 621,
+      "w": 390,
+      "h": 144
+     },
+     "ctas": [
+      {
+       "label": "Contact",
+       "rect": {
+        "x": 20,
+        "y": 186,
+        "w": 162,
+        "h": 32
+       }
+      },
+      {
+       "label": "",
+       "rect": {
+        "x": 325,
+        "y": 631,
+        "w": 55,
+        "h": 52
+       }
+      },
+      {
+       "label": "",
+       "rect": {
+        "x": 325,
+        "y": 703,
+        "w": 55,
+        "h": 52
+       }
+      }
+     ],
+     "candidates": {
+      "above_dock_right": {
+       "candidate": {
+        "x": 318,
+        "y": 553,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left": {
+       "candidate": {
+        "x": 16,
+        "y": 772,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left_16": {
+       "candidate": {
+        "x": 16,
+        "y": 772,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_right_16": {
+       "candidate": {
+        "x": 318,
+        "y": 772,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": [
+        {
+         "label": "Scroll to Top",
+         "rect": {
+          "x": 329,
+          "y": 783,
+          "w": 32,
+          "h": 32
+         },
+         "z": "99"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "/faq/": {
+    "top_cookie": {
+     "W": 390,
+     "H": 844,
+     "cookie": {
+      "x": 0,
+      "y": 744,
+      "w": 390,
+      "h": 100
+     },
+     "dock": {
+      "x": 0,
+      "y": 581,
+      "w": 390,
+      "h": 144
+     },
+     "ctas": [
+      {
+       "label": "Reject",
+       "rect": {
+        "x": 17,
+        "y": 787,
+        "w": 172,
+        "h": 44
+       }
+      },
+      {
+       "label": "OK",
+       "rect": {
+        "x": 201,
+        "y": 787,
+        "w": 172,
+        "h": 44
+       }
+      },
+      {
+       "label": "(720) 263-1345",
+       "rect": {
+        "x": 156,
+        "y": 508,
+        "w": 200,
+        "h": 46
+       }
+      },
+      {
+       "label": "",
+       "rect": {
+        "x": 325,
+        "y": 591,
+        "w": 55,
+        "h": 52
+       }
+      },
+      {
+       "label": "",
+       "rect": {
+        "x": 325,
+        "y": 663,
+        "w": 55,
+        "h": 52
+       }
+      }
+     ],
+     "candidates": {
+      "above_dock_right": {
+       "candidate": {
+        "x": 318,
+        "y": 513,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [
+        {
+         "label": "(720) 263-1345",
+         "rect": {
+          "x": 156,
+          "y": 508,
+          "w": 200,
+          "h": 46
+         }
+        }
+       ],
+       "fixedHits": []
+      },
+      "bottom_left": {
+       "candidate": {
+        "x": 16,
+        "y": 676,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": [
+        {
+         "label": "",
+         "rect": {
+          "x": 0,
+          "y": 581,
+          "w": 390,
+          "h": 144
+         },
+         "z": "9999"
+        }
+       ]
+      },
+      "bottom_left_16": {
+       "candidate": {
+        "x": 16,
+        "y": 772,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [
+        {
+         "label": "Reject",
+         "rect": {
+          "x": 17,
+          "y": 787,
+          "w": 172,
+          "h": 44
+         }
+        }
+       ],
+       "fixedHits": [
+        {
+         "label": "We use cookies. Privacy Policy Reject OK",
+         "rect": {
+          "x": 0,
+          "y": 744,
+          "w": 390,
+          "h": 100
+         },
+         "z": "9999999"
+        }
+       ]
+      },
+      "bottom_right_16": {
+       "candidate": {
+        "x": 318,
+        "y": 772,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [
+        {
+         "label": "OK",
+         "rect": {
+          "x": 201,
+          "y": 787,
+          "w": 172,
+          "h": 44
+         }
+        }
+       ],
+       "fixedHits": [
+        {
+         "label": "We use cookies. Privacy Policy Reject OK",
+         "rect": {
+          "x": 0,
+          "y": 744,
+          "w": 390,
+          "h": 100
+         },
+         "z": "9999999"
+        }
+       ]
+      }
+     }
+    },
+    "bottom_cookieHidden": {
+     "W": 390,
+     "H": 844,
+     "cookie": null,
+     "dock": {
+      "x": 0,
+      "y": 621,
+      "w": 390,
+      "h": 144
+     },
+     "ctas": [
+      {
+       "label": "(720) 263-1345",
+       "rect": {
+        "x": 156,
+        "y": 508,
+        "w": 200,
+        "h": 46
+       }
+      },
+      {
+       "label": "",
+       "rect": {
+        "x": 325,
+        "y": 631,
+        "w": 55,
+        "h": 52
+       }
+      },
+      {
+       "label": "",
+       "rect": {
+        "x": 325,
+        "y": 703,
+        "w": 55,
+        "h": 52
+       }
+      }
+     ],
+     "candidates": {
+      "above_dock_right": {
+       "candidate": {
+        "x": 318,
+        "y": 553,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [
+        {
+         "label": "(720) 263-1345",
+         "rect": {
+          "x": 156,
+          "y": 508,
+          "w": 200,
+          "h": 46
+         }
+        }
+       ],
+       "fixedHits": []
+      },
+      "bottom_left": {
+       "candidate": {
+        "x": 16,
+        "y": 772,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left_16": {
+       "candidate": {
+        "x": 16,
+        "y": 772,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_right_16": {
+       "candidate": {
+        "x": 318,
+        "y": 772,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      }
+     }
+    },
+    "bottom_scroll_cookieHidden": {
+     "W": 390,
+     "H": 844,
+     "cookie": null,
+     "dock": {
+      "x": 0,
+      "y": 621,
+      "w": 390,
+      "h": 144
+     },
+     "ctas": [
+      {
+       "label": "(720) 263-1345",
+       "rect": {
+        "x": 20,
+        "y": 101,
+        "w": 350,
+        "h": 26
+       }
+      },
+      {
+       "label": "Contact",
+       "rect": {
+        "x": 20,
+        "y": 505,
+        "w": 162,
+        "h": 32
+       }
+      },
+      {
+       "label": "",
+       "rect": {
+        "x": 325,
+        "y": 631,
+        "w": 55,
+        "h": 52
+       }
+      },
+      {
+       "label": "",
+       "rect": {
+        "x": 325,
+        "y": 703,
+        "w": 55,
+        "h": 52
+       }
+      }
+     ],
+     "candidates": {
+      "above_dock_right": {
+       "candidate": {
+        "x": 318,
+        "y": 553,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left": {
+       "candidate": {
+        "x": 16,
+        "y": 772,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left_16": {
+       "candidate": {
+        "x": 16,
+        "y": 772,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_right_16": {
+       "candidate": {
+        "x": 318,
+        "y": 772,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": [
+        {
+         "label": "Scroll to Top",
+         "rect": {
+          "x": 329,
+          "y": 783,
+          "w": 32,
+          "h": 32
+         },
+         "z": "99"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "/water-heater/": {
+    "top_cookie": {
+     "W": 1028,
+     "H": 2225,
+     "cookie": null,
+     "dock": {
+      "x": 0,
+      "y": 23771,
+      "w": 390,
+      "h": 137
+     },
+     "ctas": [
+      {
+       "label": "Contact",
+       "rect": {
+        "x": 50,
+        "y": 1804,
+        "w": 85,
+        "h": 23
+       }
+      }
+     ],
+     "candidates": {
+      "above_dock_right": {
+       "candidate": {
+        "x": 956,
+        "y": 23703,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left": {
+       "candidate": {
+        "x": 16,
+        "y": 2153,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left_16": {
+       "candidate": {
+        "x": 16,
+        "y": 2153,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_right_16": {
+       "candidate": {
+        "x": 956,
+        "y": 2153,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      }
+     }
+    },
+    "bottom_cookieHidden": {
+     "W": 1028,
+     "H": 2225,
+     "cookie": null,
+     "dock": {
+      "x": 0,
+      "y": 23771,
+      "w": 390,
+      "h": 137
+     },
+     "ctas": [
+      {
+       "label": "Contact",
+       "rect": {
+        "x": 50,
+        "y": 1804,
+        "w": 85,
+        "h": 23
+       }
+      }
+     ],
+     "candidates": {
+      "above_dock_right": {
+       "candidate": {
+        "x": 956,
+        "y": 23703,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left": {
+       "candidate": {
+        "x": 16,
+        "y": 2153,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left_16": {
+       "candidate": {
+        "x": 16,
+        "y": 2153,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_right_16": {
+       "candidate": {
+        "x": 956,
+        "y": 2153,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      }
+     }
+    },
+    "bottom_scroll_cookieHidden": {
+     "W": 1028,
+     "H": 2225,
+     "cookie": null,
+     "dock": {
+      "x": 0,
+      "y": 2089,
+      "w": 390,
+      "h": 137
+     },
+     "ctas": [
+      {
+       "label": "Contact",
+       "rect": {
+        "x": 50,
+        "y": 1299,
+        "w": 51,
+        "h": 24
+       }
+      },
+      {
+       "label": "",
+       "rect": {
+        "x": 0,
+        "y": 2089,
+        "w": 390,
+        "h": 68
+       }
+      },
+      {
+       "label": "",
+       "rect": {
+        "x": 0,
+        "y": 2157,
+        "w": 390,
+        "h": 68
+       }
+      }
+     ],
+     "candidates": {
+      "above_dock_right": {
+       "candidate": {
+        "x": 956,
+        "y": 2021,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left": {
+       "candidate": {
+        "x": 16,
+        "y": 2153,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [
+        {
+         "label": "",
+         "rect": {
+          "x": 0,
+          "y": 2089,
+          "w": 390,
+          "h": 68
+         }
+        },
+        {
+         "label": "",
+         "rect": {
+          "x": 0,
+          "y": 2157,
+          "w": 390,
+          "h": 68
+         }
+        }
+       ],
+       "fixedHits": []
+      },
+      "bottom_left_16": {
+       "candidate": {
+        "x": 16,
+        "y": 2153,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [
+        {
+         "label": "",
+         "rect": {
+          "x": 0,
+          "y": 2089,
+          "w": 390,
+          "h": 68
+         }
+        },
+        {
+         "label": "",
+         "rect": {
+          "x": 0,
+          "y": 2157,
+          "w": 390,
+          "h": 68
+         }
+        }
+       ],
+       "fixedHits": []
+      },
+      "bottom_right_16": {
+       "candidate": {
+        "x": 956,
+        "y": 2153,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": [
+        {
+         "label": "Scroll to Top",
+         "rect": {
+          "x": 967,
+          "y": 2164,
+          "w": 32,
+          "h": 32
+         },
+         "z": "99"
+        }
+       ]
+      }
+     }
+    }
+   }
+  },
+  "desktop": {
+   "/": {
+    "top_cookie": {
+     "W": 1440,
+     "H": 1000,
+     "cookie": null,
+     "dock": {
+      "x": 0,
+      "y": 61091,
+      "w": 1440,
+      "h": 153
+     },
+     "ctas": [],
+     "candidates": {
+      "above_dock_right": {
+       "candidate": {
+        "x": 1368,
+        "y": 61023,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left": {
+       "candidate": {
+        "x": 16,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left_16": {
+       "candidate": {
+        "x": 16,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_right_16": {
+       "candidate": {
+        "x": 1368,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      }
+     }
+    },
+    "bottom_cookieHidden": {
+     "W": 1440,
+     "H": 1000,
+     "cookie": null,
+     "dock": {
+      "x": 0,
+      "y": 61091,
+      "w": 1440,
+      "h": 153
+     },
+     "ctas": [],
+     "candidates": {
+      "above_dock_right": {
+       "candidate": {
+        "x": 1368,
+        "y": 61023,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left": {
+       "candidate": {
+        "x": 16,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left_16": {
+       "candidate": {
+        "x": 16,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_right_16": {
+       "candidate": {
+        "x": 1368,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      }
+     }
+    },
+    "bottom_scroll_cookieHidden": {
+     "W": 1440,
+     "H": 1000,
+     "cookie": null,
+     "dock": {
+      "x": 0,
+      "y": 847,
+      "w": 1440,
+      "h": 153
+     },
+     "ctas": [
+      {
+       "label": "Contact",
+       "rect": {
+        "x": 70,
+        "y": 64,
+        "w": 51,
+        "h": 24
+       }
+      },
+      {
+       "label": "",
+       "rect": {
+        "x": 0,
+        "y": 847,
+        "w": 1440,
+        "h": 77
+       }
+      },
+      {
+       "label": "",
+       "rect": {
+        "x": 0,
+        "y": 924,
+        "w": 1440,
+        "h": 77
+       }
+      }
+     ],
+     "candidates": {
+      "above_dock_right": {
+       "candidate": {
+        "x": 1368,
+        "y": 779,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left": {
+       "candidate": {
+        "x": 16,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [
+        {
+         "label": "",
+         "rect": {
+          "x": 0,
+          "y": 924,
+          "w": 1440,
+          "h": 77
+         }
+        }
+       ],
+       "fixedHits": []
+      },
+      "bottom_left_16": {
+       "candidate": {
+        "x": 16,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [
+        {
+         "label": "",
+         "rect": {
+          "x": 0,
+          "y": 924,
+          "w": 1440,
+          "h": 77
+         }
+        }
+       ],
+       "fixedHits": []
+      },
+      "bottom_right_16": {
+       "candidate": {
+        "x": 1368,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [
+        {
+         "label": "",
+         "rect": {
+          "x": 0,
+          "y": 924,
+          "w": 1440,
+          "h": 77
+         }
+        }
+       ],
+       "fixedHits": [
+        {
+         "label": "Scroll to Top",
+         "rect": {
+          "x": 1379,
+          "y": 939,
+          "w": 32,
+          "h": 32
+         },
+         "z": "99"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "/contact/": {
+    "top_cookie": {
+     "W": 1440,
+     "H": 1000,
+     "cookie": null,
+     "dock": {
+      "x": 0,
+      "y": 36350,
+      "w": 1440,
+      "h": 153
+     },
+     "ctas": [],
+     "candidates": {
+      "above_dock_right": {
+       "candidate": {
+        "x": 1368,
+        "y": 36282,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left": {
+       "candidate": {
+        "x": 16,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left_16": {
+       "candidate": {
+        "x": 16,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_right_16": {
+       "candidate": {
+        "x": 1368,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      }
+     }
+    },
+    "bottom_cookieHidden": {
+     "W": 1440,
+     "H": 1000,
+     "cookie": null,
+     "dock": {
+      "x": 0,
+      "y": 36350,
+      "w": 1440,
+      "h": 153
+     },
+     "ctas": [],
+     "candidates": {
+      "above_dock_right": {
+       "candidate": {
+        "x": 1368,
+        "y": 36282,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left": {
+       "candidate": {
+        "x": 16,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left_16": {
+       "candidate": {
+        "x": 16,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_right_16": {
+       "candidate": {
+        "x": 1368,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      }
+     }
+    },
+    "bottom_scroll_cookieHidden": {
+     "W": 1440,
+     "H": 1000,
+     "cookie": null,
+     "dock": {
+      "x": 0,
+      "y": 847,
+      "w": 1440,
+      "h": 153
+     },
+     "ctas": [
+      {
+       "label": "Contact",
+       "rect": {
+        "x": 70,
+        "y": 63,
+        "w": 51,
+        "h": 24
+       }
+      },
+      {
+       "label": "",
+       "rect": {
+        "x": 0,
+        "y": 847,
+        "w": 1440,
+        "h": 77
+       }
+      },
+      {
+       "label": "",
+       "rect": {
+        "x": 0,
+        "y": 923,
+        "w": 1440,
+        "h": 77
+       }
+      }
+     ],
+     "candidates": {
+      "above_dock_right": {
+       "candidate": {
+        "x": 1368,
+        "y": 779,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left": {
+       "candidate": {
+        "x": 16,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [
+        {
+         "label": "",
+         "rect": {
+          "x": 0,
+          "y": 923,
+          "w": 1440,
+          "h": 77
+         }
+        }
+       ],
+       "fixedHits": []
+      },
+      "bottom_left_16": {
+       "candidate": {
+        "x": 16,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [
+        {
+         "label": "",
+         "rect": {
+          "x": 0,
+          "y": 923,
+          "w": 1440,
+          "h": 77
+         }
+        }
+       ],
+       "fixedHits": []
+      },
+      "bottom_right_16": {
+       "candidate": {
+        "x": 1368,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [
+        {
+         "label": "",
+         "rect": {
+          "x": 0,
+          "y": 923,
+          "w": 1440,
+          "h": 77
+         }
+        }
+       ],
+       "fixedHits": [
+        {
+         "label": "Scroll to Top",
+         "rect": {
+          "x": 1379,
+          "y": 939,
+          "w": 32,
+          "h": 32
+         },
+         "z": "99"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "/faq/": {
+    "top_cookie": {
+     "W": 1440,
+     "H": 1000,
+     "cookie": null,
+     "dock": {
+      "x": 0,
+      "y": 81885,
+      "w": 1440,
+      "h": 153
+     },
+     "ctas": [],
+     "candidates": {
+      "above_dock_right": {
+       "candidate": {
+        "x": 1368,
+        "y": 81817,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left": {
+       "candidate": {
+        "x": 16,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left_16": {
+       "candidate": {
+        "x": 16,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_right_16": {
+       "candidate": {
+        "x": 1368,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      }
+     }
+    },
+    "bottom_cookieHidden": {
+     "W": 1440,
+     "H": 1000,
+     "cookie": null,
+     "dock": {
+      "x": 0,
+      "y": 81885,
+      "w": 1440,
+      "h": 153
+     },
+     "ctas": [],
+     "candidates": {
+      "above_dock_right": {
+       "candidate": {
+        "x": 1368,
+        "y": 81817,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left": {
+       "candidate": {
+        "x": 16,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left_16": {
+       "candidate": {
+        "x": 16,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_right_16": {
+       "candidate": {
+        "x": 1368,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      }
+     }
+    },
+    "bottom_scroll_cookieHidden": {
+     "W": 1440,
+     "H": 1000,
+     "cookie": null,
+     "dock": {
+      "x": 0,
+      "y": 847,
+      "w": 1440,
+      "h": 153
+     },
+     "ctas": [
+      {
+       "label": "Contact",
+       "rect": {
+        "x": 70,
+        "y": 63,
+        "w": 51,
+        "h": 24
+       }
+      },
+      {
+       "label": "",
+       "rect": {
+        "x": 0,
+        "y": 847,
+        "w": 1440,
+        "h": 77
+       }
+      },
+      {
+       "label": "",
+       "rect": {
+        "x": 0,
+        "y": 924,
+        "w": 1440,
+        "h": 77
+       }
+      }
+     ],
+     "candidates": {
+      "above_dock_right": {
+       "candidate": {
+        "x": 1368,
+        "y": 779,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left": {
+       "candidate": {
+        "x": 16,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [
+        {
+         "label": "",
+         "rect": {
+          "x": 0,
+          "y": 924,
+          "w": 1440,
+          "h": 77
+         }
+        }
+       ],
+       "fixedHits": []
+      },
+      "bottom_left_16": {
+       "candidate": {
+        "x": 16,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [
+        {
+         "label": "",
+         "rect": {
+          "x": 0,
+          "y": 924,
+          "w": 1440,
+          "h": 77
+         }
+        }
+       ],
+       "fixedHits": []
+      },
+      "bottom_right_16": {
+       "candidate": {
+        "x": 1368,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [
+        {
+         "label": "",
+         "rect": {
+          "x": 0,
+          "y": 924,
+          "w": 1440,
+          "h": 77
+         }
+        }
+       ],
+       "fixedHits": [
+        {
+         "label": "Scroll to Top",
+         "rect": {
+          "x": 1379,
+          "y": 939,
+          "w": 32,
+          "h": 32
+         },
+         "z": "99"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "/water-heater/": {
+    "top_cookie": {
+     "W": 1440,
+     "H": 1000,
+     "cookie": null,
+     "dock": {
+      "x": 0,
+      "y": 56702,
+      "w": 1440,
+      "h": 153
+     },
+     "ctas": [],
+     "candidates": {
+      "above_dock_right": {
+       "candidate": {
+        "x": 1368,
+        "y": 56634,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left": {
+       "candidate": {
+        "x": 16,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left_16": {
+       "candidate": {
+        "x": 16,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_right_16": {
+       "candidate": {
+        "x": 1368,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      }
+     }
+    },
+    "bottom_cookieHidden": {
+     "W": 1440,
+     "H": 1000,
+     "cookie": null,
+     "dock": {
+      "x": 0,
+      "y": 56702,
+      "w": 1440,
+      "h": 153
+     },
+     "ctas": [],
+     "candidates": {
+      "above_dock_right": {
+       "candidate": {
+        "x": 1368,
+        "y": 56634,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left": {
+       "candidate": {
+        "x": 16,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left_16": {
+       "candidate": {
+        "x": 16,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_right_16": {
+       "candidate": {
+        "x": 1368,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      }
+     }
+    },
+    "bottom_scroll_cookieHidden": {
+     "W": 1440,
+     "H": 1000,
+     "cookie": null,
+     "dock": {
+      "x": 0,
+      "y": 847,
+      "w": 1440,
+      "h": 153
+     },
+     "ctas": [
+      {
+       "label": "Contact",
+       "rect": {
+        "x": 70,
+        "y": 63,
+        "w": 51,
+        "h": 24
+       }
+      },
+      {
+       "label": "",
+       "rect": {
+        "x": 0,
+        "y": 847,
+        "w": 1440,
+        "h": 77
+       }
+      },
+      {
+       "label": "",
+       "rect": {
+        "x": 0,
+        "y": 923,
+        "w": 1440,
+        "h": 77
+       }
+      }
+     ],
+     "candidates": {
+      "above_dock_right": {
+       "candidate": {
+        "x": 1368,
+        "y": 779,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [],
+       "fixedHits": []
+      },
+      "bottom_left": {
+       "candidate": {
+        "x": 16,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [
+        {
+         "label": "",
+         "rect": {
+          "x": 0,
+          "y": 923,
+          "w": 1440,
+          "h": 77
+         }
+        }
+       ],
+       "fixedHits": []
+      },
+      "bottom_left_16": {
+       "candidate": {
+        "x": 16,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [
+        {
+         "label": "",
+         "rect": {
+          "x": 0,
+          "y": 923,
+          "w": 1440,
+          "h": 77
+         }
+        }
+       ],
+       "fixedHits": []
+      },
+      "bottom_right_16": {
+       "candidate": {
+        "x": 1368,
+        "y": 928,
+        "w": 56,
+        "h": 56
+       },
+       "ctaHits": [
+        {
+         "label": "",
+         "rect": {
+          "x": 0,
+          "y": 923,
+          "w": 1440,
+          "h": 77
+         }
+        }
+       ],
+       "fixedHits": [
+        {
+         "label": "Scroll to Top",
+         "rect": {
+          "x": 1379,
+          "y": 939,
+          "w": 32,
+          "h": 32
+         },
+         "z": "99"
+        }
+       ]
+      }
+     }
+    }
+   }
+  }
+ }
+}

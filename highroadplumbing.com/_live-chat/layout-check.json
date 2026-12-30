@@ -1,0 +1,4389 @@
+{
+ "base": "http://127.0.0.1:4784",
+ "at": "2026-12-30T16:13:36.028Z",
+ "viewports": {
+  "desktop": {
+   "/": {
+    "top": {
+     "innerWidth": 1440,
+     "innerHeight": 1000,
+     "scrollY": 0,
+     "docHeight": 6627,
+     "fixed": [
+      {
+       "sel": "div.cky-consent-container.cky-banner-bottom",
+       "text": "We use cookies. Privacy Policy Reject OK",
+       "position": "fixed",
+       "z": "9999999",
+       "rect": {
+        "x": 0,
+        "y": 930,
+        "w": 1440,
+        "h": 70,
+        "bottom": 1000,
+        "right": 1440
+       },
+       "role": "region",
+       "isBanner": false,
+       "isFloating": true
+      },
+      {
+       "sel": "#dsh-local-preview",
+       "text": "LOCAL PREVIEW — proposed audit fixes staged in the workspace. Forms are disabled. This is not the li",
+       "position": "sticky",
+       "z": "99999",
+       "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 36,
+        "bottom": 36,
+        "right": 1440
+       },
+       "role": null,
+       "isBanner": true,
+       "isFloating": false
+      },
+      {
+       "sel": "div.elementor-element.elementor-element-289d92e.e-con-full",
+       "text": "",
+       "position": "fixed",
+       "z": "9999",
+       "rect": {
+        "x": 1339,
+        "y": 727,
+        "w": 101,
+        "h": 154,
+        "bottom": 881,
+        "right": 1440
+       },
+       "role": null,
+       "isBanner": false,
+       "isFloating": true
+      }
+     ],
+     "ctas": [
+      {
+       "sel": "button.cky-btn.cky-btn-reject",
+       "text": "Reject",
+       "href": null,
+       "rect": {
+        "x": 1230,
+        "y": 943,
+        "w": 99,
+        "h": 44,
+        "bottom": 987,
+        "right": 1329
+       }
+      },
+      {
+       "sel": "button.cky-btn.cky-btn-accept",
+       "text": "OK",
+       "href": null,
+       "rect": {
+        "x": 1337,
+        "y": 943,
+        "w": 78,
+        "h": 44,
+        "bottom": 987,
+        "right": 1415
+       }
+      },
+      {
+       "sel": "a.elementor-item.menu-link",
+       "text": "Contact",
+       "href": "/contact/",
+       "rect": {
+        "x": 997,
+        "y": 69,
+        "w": 85,
+        "h": 46,
+        "bottom": 115,
+        "right": 1082
+       }
+      },
+      {
+       "sel": "a.eael-creative-button.eael-creative-button--default.eael-cb-icon-position-right",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 1102,
+        "y": 67,
+        "w": 223,
+        "h": 50,
+        "bottom": 117,
+        "right": 1325
+       }
+      },
+      {
+       "sel": "a.hrp-call",
+       "text": "Call (720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 110,
+        "y": 483,
+        "w": 212,
+        "h": 47,
+        "bottom": 530,
+        "right": 322
+       }
+      },
+      {
+       "sel": "a.hrp-note",
+       "text": "Send us a note",
+       "href": "#contact-form",
+       "rect": {
+        "x": 337,
+        "y": 481,
+        "w": 171,
+        "h": 51,
+        "bottom": 532,
+        "right": 508
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 981,
+        "y": 476,
+        "w": 136,
+        "h": 21,
+        "bottom": 497,
+        "right": 1116
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 982,
+        "y": 5555,
+        "w": 147,
+        "h": 25,
+        "bottom": 5580,
+        "right": 1128
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 420,
+        "y": 6209,
+        "w": 290,
+        "h": 26,
+        "bottom": 6236,
+        "right": 710
+       }
+      },
+      {
+       "sel": "a.elementor-item.menu-link",
+       "text": "Contact",
+       "href": "/contact/",
+       "rect": {
+        "x": 760,
+        "y": 6336,
+        "w": 162,
+        "h": 32,
+        "bottom": 6368,
+        "right": 922
+       }
+      },
+      {
+       "sel": "a.elementor-icon",
+       "text": "",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 1370,
+        "y": 737,
+        "w": 60,
+        "h": 57,
+        "bottom": 794,
+        "right": 1430
+       }
+      },
+      {
+       "sel": "a.elementor-icon",
+       "text": "",
+       "href": "#contact-form",
+       "rect": {
+        "x": 1370,
+        "y": 814,
+        "w": 60,
+        "h": 57,
+        "bottom": 871,
+        "right": 1430
+       }
+      }
+     ],
+     "chatCandidates": [],
+     "banner": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 36,
+      "bottom": 36,
+      "right": 1440
+     }
+    },
+    "bottom": {
+     "innerWidth": 1440,
+     "innerHeight": 1000,
+     "scrollY": 5627,
+     "docHeight": 6630,
+     "fixed": [
+      {
+       "sel": "div.cky-consent-container.cky-banner-bottom",
+       "text": "We use cookies. Privacy Policy Reject OK",
+       "position": "fixed",
+       "z": "9999999",
+       "rect": {
+        "x": 0,
+        "y": 930,
+        "w": 1440,
+        "h": 70,
+        "bottom": 1000,
+        "right": 1440
+       },
+       "role": "region",
+       "isBanner": false,
+       "isFloating": true
+      },
+      {
+       "sel": "#dsh-local-preview",
+       "text": "LOCAL PREVIEW — proposed audit fixes staged in the workspace. Forms are disabled. This is not the li",
+       "position": "sticky",
+       "z": "99999",
+       "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 36,
+        "bottom": 36,
+        "right": 1440
+       },
+       "role": null,
+       "isBanner": true,
+       "isFloating": false
+      },
+      {
+       "sel": "div.elementor-element.elementor-element-289d92e.e-con-full",
+       "text": "",
+       "position": "fixed",
+       "z": "9999",
+       "rect": {
+        "x": 1339,
+        "y": 727,
+        "w": 101,
+        "h": 154,
+        "bottom": 881,
+        "right": 1440
+       },
+       "role": null,
+       "isBanner": false,
+       "isFloating": true
+      },
+      {
+       "sel": "#ast-scroll-top",
+       "text": "Scroll to Top",
+       "position": "fixed",
+       "z": "99",
+       "rect": {
+        "x": 1379,
+        "y": 939,
+        "w": 32,
+        "h": 32,
+        "bottom": 970,
+        "right": 1410
+       },
+       "role": null,
+       "isBanner": false,
+       "isFloating": true
+      }
+     ],
+     "ctas": [
+      {
+       "sel": "button.cky-btn.cky-btn-reject",
+       "text": "Reject",
+       "href": null,
+       "rect": {
+        "x": 1230,
+        "y": 943,
+        "w": 99,
+        "h": 44,
+        "bottom": 987,
+        "right": 1329
+       }
+      },
+      {
+       "sel": "button.cky-btn.cky-btn-accept",
+       "text": "OK",
+       "href": null,
+       "rect": {
+        "x": 1337,
+        "y": 943,
+        "w": 78,
+        "h": 44,
+        "bottom": 987,
+        "right": 1415
+       }
+      },
+      {
+       "sel": "a.elementor-item.menu-link",
+       "text": "Contact",
+       "href": "/contact/",
+       "rect": {
+        "x": 997,
+        "y": -5558,
+        "w": 85,
+        "h": 46,
+        "bottom": -5512,
+        "right": 1082
+       }
+      },
+      {
+       "sel": "a.eael-creative-button.eael-creative-button--default.eael-cb-icon-position-right",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 1102,
+        "y": -5560,
+        "w": 223,
+        "h": 50,
+        "bottom": -5510,
+        "right": 1325
+       }
+      },
+      {
+       "sel": "a.hrp-call",
+       "text": "Call (720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 110,
+        "y": -5144,
+        "w": 212,
+        "h": 47,
+        "bottom": -5097,
+        "right": 322
+       }
+      },
+      {
+       "sel": "a.hrp-note",
+       "text": "Send us a note",
+       "href": "#contact-form",
+       "rect": {
+        "x": 337,
+        "y": -5146,
+        "w": 171,
+        "h": 51,
+        "bottom": -5095,
+        "right": 508
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 981,
+        "y": -5151,
+        "w": 136,
+        "h": 21,
+        "bottom": -5130,
+        "right": 1116
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 982,
+        "y": -70,
+        "w": 147,
+        "h": 25,
+        "bottom": -45,
+        "right": 1128
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 420,
+        "y": 585,
+        "w": 290,
+        "h": 26,
+        "bottom": 611,
+        "right": 710
+       }
+      },
+      {
+       "sel": "a.elementor-item.menu-link",
+       "text": "Contact",
+       "href": "/contact/",
+       "rect": {
+        "x": 760,
+        "y": 712,
+        "w": 162,
+        "h": 32,
+        "bottom": 744,
+        "right": 922
+       }
+      },
+      {
+       "sel": "a.elementor-icon",
+       "text": "",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 1370,
+        "y": 737,
+        "w": 60,
+        "h": 57,
+        "bottom": 794,
+        "right": 1430
+       }
+      },
+      {
+       "sel": "a.elementor-icon",
+       "text": "",
+       "href": "#contact-form",
+       "rect": {
+        "x": 1370,
+        "y": 814,
+        "w": 60,
+        "h": 57,
+        "bottom": 871,
+        "right": 1430
+       }
+      }
+     ],
+     "chatCandidates": [],
+     "banner": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 36,
+      "bottom": 36,
+      "right": 1440
+     }
+    },
+    "overlapTest": {
+     "top": {
+      "dock": {
+       "x": 1368,
+       "y": 928,
+       "w": 56,
+       "h": 56
+      },
+      "ctaOverlaps": [
+       {
+        "sel": "button.cky-btn.cky-btn-accept",
+        "text": "OK",
+        "href": null,
+        "rect": {
+         "x": 1337,
+         "y": 943,
+         "w": 78,
+         "h": 44,
+         "bottom": 987,
+         "right": 1415
+        }
+       }
+      ],
+      "bannerOverlapsDock": true
+     },
+     "bottom": {
+      "dock": {
+       "x": 1368,
+       "y": 928,
+       "w": 56,
+       "h": 56
+      },
+      "ctaOverlaps": [
+       {
+        "sel": "button.cky-btn.cky-btn-accept",
+        "text": "OK",
+        "href": null,
+        "rect": {
+         "x": 1337,
+         "y": 943,
+         "w": 78,
+         "h": 44,
+         "bottom": 987,
+         "right": 1415
+        }
+       }
+      ],
+      "bannerOverlapsDock": true
+     }
+    },
+    "consoleErrors": [
+     "Failed to load resource: the server responded with a status of 404 (File not found)"
+    ],
+    "nonGetRequests": [
+     "POST https://www.google-analytics.com/g/collect?v=2&tid=G-7LNZ9QEQ52&gtm=45je6cg1v9289472054za208zd9289472054xf1&_p=1798647216827&gcd=13l3l3l3l1l1&npa=0&_ng=1&dma=0&cid=643438906.1798647217&frm=0&ngs=1&pscdl=noapi&rcb=16&sr=1440x1000&uaa=x86&uab=64&uafvl=Google%2520Chrome%3B159.0.8154.113%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.113&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~119404696~120385422~121049589~125040403~125040411&sid=1798647217&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2F&dt=Plumber%20in%20Littleton%2C%20CO%20%7C%20High%20Road%20Plumbing&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=899",
+     "POST https://w2-c9dea2a81a9e4d3c963d5887958afeb5.ecs.eu-west-1.on.aws/events?cee=no"
+    ]
+   },
+   "/contact/": {
+    "top": {
+     "innerWidth": 1440,
+     "innerHeight": 1000,
+     "scrollY": 0,
+     "docHeight": 3542,
+     "fixed": [
+      {
+       "sel": "div.cky-consent-container.cky-banner-bottom",
+       "text": "We use cookies. Privacy Policy Reject OK",
+       "position": "fixed",
+       "z": "9999999",
+       "rect": {
+        "x": 0,
+        "y": 930,
+        "w": 1440,
+        "h": 70,
+        "bottom": 1000,
+        "right": 1440
+       },
+       "role": "region",
+       "isBanner": false,
+       "isFloating": true
+      },
+      {
+       "sel": "#dsh-local-preview",
+       "text": "LOCAL PREVIEW — proposed audit fixes staged in the workspace. Forms are disabled. This is not the li",
+       "position": "sticky",
+       "z": "99999",
+       "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 36,
+        "bottom": 36,
+        "right": 1440
+       },
+       "role": null,
+       "isBanner": true,
+       "isFloating": false
+      },
+      {
+       "sel": "div.elementor-element.elementor-element-289d92e.e-con-full",
+       "text": "",
+       "position": "fixed",
+       "z": "9999",
+       "rect": {
+        "x": 1339,
+        "y": 727,
+        "w": 101,
+        "h": 154,
+        "bottom": 881,
+        "right": 1440
+       },
+       "role": null,
+       "isBanner": false,
+       "isFloating": true
+      }
+     ],
+     "ctas": [
+      {
+       "sel": "button.cky-btn.cky-btn-reject",
+       "text": "Reject",
+       "href": null,
+       "rect": {
+        "x": 1230,
+        "y": 943,
+        "w": 99,
+        "h": 44,
+        "bottom": 987,
+        "right": 1329
+       }
+      },
+      {
+       "sel": "button.cky-btn.cky-btn-accept",
+       "text": "OK",
+       "href": null,
+       "rect": {
+        "x": 1337,
+        "y": 943,
+        "w": 78,
+        "h": 44,
+        "bottom": 987,
+        "right": 1415
+       }
+      },
+      {
+       "sel": "a.elementor-item.elementor-item-active.menu-link",
+       "text": "Contact",
+       "href": "/contact/",
+       "rect": {
+        "x": 997,
+        "y": 69,
+        "w": 85,
+        "h": 46,
+        "bottom": 115,
+        "right": 1082
+       }
+      },
+      {
+       "sel": "a.eael-creative-button.eael-creative-button--default.eael-cb-icon-position-right",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 1102,
+        "y": 67,
+        "w": 223,
+        "h": 50,
+        "bottom": 117,
+        "right": 1325
+       }
+      },
+      {
+       "sel": "a.eael-creative-button.eael-creative-button--default.eael-cb-icon-position-right",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 110,
+        "y": 448,
+        "w": 223,
+        "h": 50,
+        "bottom": 498,
+        "right": 333
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 981,
+        "y": 425,
+        "w": 136,
+        "h": 21,
+        "bottom": 446,
+        "right": 1116
+       }
+      },
+      {
+       "sel": "a.eael-creative-button.eael-creative-button--default.eael-cb-icon-position-right",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 730,
+        "y": 1898,
+        "w": 223,
+        "h": 50,
+        "bottom": 1948,
+        "right": 953
+       }
+      },
+      {
+       "sel": "a.eael-creative-button.eael-creative-button--default.eael-cb-icon-position-right",
+       "text": "Request Estimate",
+       "href": "#contact-form",
+       "rect": {
+        "x": 110,
+        "y": 2487,
+        "w": 220,
+        "h": 50,
+        "bottom": 2537,
+        "right": 330
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 420,
+        "y": 3124,
+        "w": 290,
+        "h": 26,
+        "bottom": 3150,
+        "right": 710
+       }
+      },
+      {
+       "sel": "a.elementor-item.elementor-item-active.menu-link",
+       "text": "Contact",
+       "href": "/contact/",
+       "rect": {
+        "x": 760,
+        "y": 3251,
+        "w": 162,
+        "h": 32,
+        "bottom": 3283,
+        "right": 922
+       }
+      },
+      {
+       "sel": "a.elementor-icon",
+       "text": "",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 1370,
+        "y": 737,
+        "w": 60,
+        "h": 57,
+        "bottom": 794,
+        "right": 1430
+       }
+      },
+      {
+       "sel": "a.elementor-icon",
+       "text": "",
+       "href": "#contact-form",
+       "rect": {
+        "x": 1370,
+        "y": 814,
+        "w": 60,
+        "h": 57,
+        "bottom": 871,
+        "right": 1430
+       }
+      }
+     ],
+     "chatCandidates": [],
+     "banner": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 36,
+      "bottom": 36,
+      "right": 1440
+     }
+    },
+    "bottom": {
+     "innerWidth": 1440,
+     "innerHeight": 1000,
+     "scrollY": 2542,
+     "docHeight": 3542,
+     "fixed": [
+      {
+       "sel": "div.cky-consent-container.cky-banner-bottom",
+       "text": "We use cookies. Privacy Policy Reject OK",
+       "position": "fixed",
+       "z": "9999999",
+       "rect": {
+        "x": 0,
+        "y": 930,
+        "w": 1440,
+        "h": 70,
+        "bottom": 1000,
+        "right": 1440
+       },
+       "role": "region",
+       "isBanner": false,
+       "isFloating": true
+      },
+      {
+       "sel": "#dsh-local-preview",
+       "text": "LOCAL PREVIEW — proposed audit fixes staged in the workspace. Forms are disabled. This is not the li",
+       "position": "sticky",
+       "z": "99999",
+       "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 36,
+        "bottom": 36,
+        "right": 1440
+       },
+       "role": null,
+       "isBanner": true,
+       "isFloating": false
+      },
+      {
+       "sel": "div.elementor-element.elementor-element-289d92e.e-con-full",
+       "text": "",
+       "position": "fixed",
+       "z": "9999",
+       "rect": {
+        "x": 1339,
+        "y": 727,
+        "w": 101,
+        "h": 154,
+        "bottom": 881,
+        "right": 1440
+       },
+       "role": null,
+       "isBanner": false,
+       "isFloating": true
+      },
+      {
+       "sel": "#ast-scroll-top",
+       "text": "Scroll to Top",
+       "position": "fixed",
+       "z": "99",
+       "rect": {
+        "x": 1379,
+        "y": 939,
+        "w": 32,
+        "h": 32,
+        "bottom": 970,
+        "right": 1410
+       },
+       "role": null,
+       "isBanner": false,
+       "isFloating": true
+      }
+     ],
+     "ctas": [
+      {
+       "sel": "button.cky-btn.cky-btn-reject",
+       "text": "Reject",
+       "href": null,
+       "rect": {
+        "x": 1230,
+        "y": 943,
+        "w": 99,
+        "h": 44,
+        "bottom": 987,
+        "right": 1329
+       }
+      },
+      {
+       "sel": "button.cky-btn.cky-btn-accept",
+       "text": "OK",
+       "href": null,
+       "rect": {
+        "x": 1337,
+        "y": 943,
+        "w": 78,
+        "h": 44,
+        "bottom": 987,
+        "right": 1415
+       }
+      },
+      {
+       "sel": "a.elementor-item.elementor-item-active.menu-link",
+       "text": "Contact",
+       "href": "/contact/",
+       "rect": {
+        "x": 997,
+        "y": -2473,
+        "w": 85,
+        "h": 46,
+        "bottom": -2427,
+        "right": 1082
+       }
+      },
+      {
+       "sel": "a.eael-creative-button.eael-creative-button--default.eael-cb-icon-position-right",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 1102,
+        "y": -2475,
+        "w": 223,
+        "h": 50,
+        "bottom": -2425,
+        "right": 1325
+       }
+      },
+      {
+       "sel": "a.eael-creative-button.eael-creative-button--default.eael-cb-icon-position-right",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 110,
+        "y": -2094,
+        "w": 223,
+        "h": 50,
+        "bottom": -2044,
+        "right": 333
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 981,
+        "y": -2117,
+        "w": 136,
+        "h": 21,
+        "bottom": -2096,
+        "right": 1116
+       }
+      },
+      {
+       "sel": "a.eael-creative-button.eael-creative-button--default.eael-cb-icon-position-right",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 730,
+        "y": -644,
+        "w": 223,
+        "h": 50,
+        "bottom": -594,
+        "right": 953
+       }
+      },
+      {
+       "sel": "a.eael-creative-button.eael-creative-button--default.eael-cb-icon-position-right",
+       "text": "Request Estimate",
+       "href": "#contact-form",
+       "rect": {
+        "x": 110,
+        "y": -55,
+        "w": 220,
+        "h": 50,
+        "bottom": -5,
+        "right": 330
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 420,
+        "y": 582,
+        "w": 290,
+        "h": 26,
+        "bottom": 609,
+        "right": 710
+       }
+      },
+      {
+       "sel": "a.elementor-item.elementor-item-active.menu-link",
+       "text": "Contact",
+       "href": "/contact/",
+       "rect": {
+        "x": 760,
+        "y": 710,
+        "w": 162,
+        "h": 32,
+        "bottom": 742,
+        "right": 922
+       }
+      },
+      {
+       "sel": "a.elementor-icon",
+       "text": "",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 1370,
+        "y": 737,
+        "w": 60,
+        "h": 57,
+        "bottom": 794,
+        "right": 1430
+       }
+      },
+      {
+       "sel": "a.elementor-icon",
+       "text": "",
+       "href": "#contact-form",
+       "rect": {
+        "x": 1370,
+        "y": 814,
+        "w": 60,
+        "h": 57,
+        "bottom": 871,
+        "right": 1430
+       }
+      }
+     ],
+     "chatCandidates": [],
+     "banner": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 36,
+      "bottom": 36,
+      "right": 1440
+     }
+    },
+    "overlapTest": {
+     "top": {
+      "dock": {
+       "x": 1368,
+       "y": 928,
+       "w": 56,
+       "h": 56
+      },
+      "ctaOverlaps": [
+       {
+        "sel": "button.cky-btn.cky-btn-accept",
+        "text": "OK",
+        "href": null,
+        "rect": {
+         "x": 1337,
+         "y": 943,
+         "w": 78,
+         "h": 44,
+         "bottom": 987,
+         "right": 1415
+        }
+       }
+      ],
+      "bannerOverlapsDock": true
+     },
+     "bottom": {
+      "dock": {
+       "x": 1368,
+       "y": 928,
+       "w": 56,
+       "h": 56
+      },
+      "ctaOverlaps": [
+       {
+        "sel": "button.cky-btn.cky-btn-accept",
+        "text": "OK",
+        "href": null,
+        "rect": {
+         "x": 1337,
+         "y": 943,
+         "w": 78,
+         "h": 44,
+         "bottom": 987,
+         "right": 1415
+        }
+       }
+      ],
+      "bannerOverlapsDock": true
+     }
+    },
+    "consoleErrors": [
+     "Failed to load resource: the server responded with a status of 404 (File not found)"
+    ],
+    "nonGetRequests": [
+     "POST https://www.google-analytics.com/g/collect?v=2&tid=G-7LNZ9QEQ52&gtm=45je6cg1v9289472054za208zd9289472054xf1&_p=1798647224586&gcd=13l3l3l3l1l1&npa=0&_ng=1&dma=0&cid=2097757382.1798647225&frm=0&ngs=1&pscdl=noapi&rcb=16&sr=1440x1000&uaa=x86&uab=64&uafvl=Google%2520Chrome%3B159.0.8154.113%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.113&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120385422~121049589~124411062~125040403~125040411&sid=1798647224&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Fcontact%2F&dt=Contact%20High%20Road%20Plumbing%20%7C%20Littleton%2C%20CO%20Plumber&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=574",
+     "POST https://w2-c9dea2a81a9e4d3c963d5887958afeb5.ecs.eu-west-1.on.aws/events?cee=no"
+    ]
+   },
+   "/faq/": {
+    "top": {
+     "innerWidth": 1440,
+     "innerHeight": 1000,
+     "scrollY": 0,
+     "docHeight": 11247,
+     "fixed": [
+      {
+       "sel": "div.cky-consent-container.cky-banner-bottom",
+       "text": "We use cookies. Privacy Policy Reject OK",
+       "position": "fixed",
+       "z": "9999999",
+       "rect": {
+        "x": 0,
+        "y": 930,
+        "w": 1440,
+        "h": 70,
+        "bottom": 1000,
+        "right": 1440
+       },
+       "role": "region",
+       "isBanner": false,
+       "isFloating": true
+      },
+      {
+       "sel": "#dsh-local-preview",
+       "text": "LOCAL PREVIEW — proposed audit fixes staged in the workspace. Forms are disabled. This is not the li",
+       "position": "sticky",
+       "z": "99999",
+       "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 36,
+        "bottom": 36,
+        "right": 1440
+       },
+       "role": null,
+       "isBanner": true,
+       "isFloating": false
+      },
+      {
+       "sel": "div.elementor-element.elementor-element-289d92e.e-con-full",
+       "text": "",
+       "position": "fixed",
+       "z": "9999",
+       "rect": {
+        "x": 1339,
+        "y": 727,
+        "w": 101,
+        "h": 154,
+        "bottom": 881,
+        "right": 1440
+       },
+       "role": null,
+       "isBanner": false,
+       "isFloating": true
+      }
+     ],
+     "ctas": [
+      {
+       "sel": "button.cky-btn.cky-btn-reject",
+       "text": "Reject",
+       "href": null,
+       "rect": {
+        "x": 1230,
+        "y": 943,
+        "w": 99,
+        "h": 44,
+        "bottom": 987,
+        "right": 1329
+       }
+      },
+      {
+       "sel": "button.cky-btn.cky-btn-accept",
+       "text": "OK",
+       "href": null,
+       "rect": {
+        "x": 1337,
+        "y": 943,
+        "w": 78,
+        "h": 44,
+        "bottom": 987,
+        "right": 1415
+       }
+      },
+      {
+       "sel": "a.elementor-item.menu-link",
+       "text": "Contact",
+       "href": "/contact/",
+       "rect": {
+        "x": 997,
+        "y": 69,
+        "w": 85,
+        "h": 46,
+        "bottom": 115,
+        "right": 1082
+       }
+      },
+      {
+       "sel": "a.eael-creative-button.eael-creative-button--default.eael-cb-icon-position-right",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 1102,
+        "y": 67,
+        "w": 223,
+        "h": 50,
+        "bottom": 117,
+        "right": 1325
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 696,
+        "y": 420,
+        "w": 614,
+        "h": 53,
+        "bottom": 473,
+        "right": 1310
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 951,
+        "y": 3134,
+        "w": 147,
+        "h": 25,
+        "bottom": 3159,
+        "right": 1098
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 770,
+        "y": 10155,
+        "w": 147,
+        "h": 25,
+        "bottom": 10180,
+        "right": 917
+       }
+      },
+      {
+       "sel": "a",
+       "text": "contact page",
+       "href": "/contact/",
+       "rect": {
+        "x": 1169,
+        "y": 10155,
+        "w": 121,
+        "h": 25,
+        "bottom": 10180,
+        "right": 1290
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 420,
+        "y": 10829,
+        "w": 290,
+        "h": 26,
+        "bottom": 10856,
+        "right": 710
+       }
+      },
+      {
+       "sel": "a.elementor-item.menu-link",
+       "text": "Contact",
+       "href": "/contact/",
+       "rect": {
+        "x": 760,
+        "y": 10957,
+        "w": 162,
+        "h": 32,
+        "bottom": 10989,
+        "right": 922
+       }
+      },
+      {
+       "sel": "a.elementor-icon",
+       "text": "",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 1370,
+        "y": 737,
+        "w": 60,
+        "h": 57,
+        "bottom": 794,
+        "right": 1430
+       }
+      },
+      {
+       "sel": "a.elementor-icon",
+       "text": "",
+       "href": "/contact/#contact-form",
+       "rect": {
+        "x": 1370,
+        "y": 814,
+        "w": 60,
+        "h": 57,
+        "bottom": 871,
+        "right": 1430
+       }
+      }
+     ],
+     "chatCandidates": [],
+     "banner": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 36,
+      "bottom": 36,
+      "right": 1440
+     }
+    },
+    "bottom": {
+     "innerWidth": 1440,
+     "innerHeight": 1000,
+     "scrollY": 10247,
+     "docHeight": 11250,
+     "fixed": [
+      {
+       "sel": "div.cky-consent-container.cky-banner-bottom",
+       "text": "We use cookies. Privacy Policy Reject OK",
+       "position": "fixed",
+       "z": "9999999",
+       "rect": {
+        "x": 0,
+        "y": 930,
+        "w": 1440,
+        "h": 70,
+        "bottom": 1000,
+        "right": 1440
+       },
+       "role": "region",
+       "isBanner": false,
+       "isFloating": true
+      },
+      {
+       "sel": "#dsh-local-preview",
+       "text": "LOCAL PREVIEW — proposed audit fixes staged in the workspace. Forms are disabled. This is not the li",
+       "position": "sticky",
+       "z": "99999",
+       "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 36,
+        "bottom": 36,
+        "right": 1440
+       },
+       "role": null,
+       "isBanner": true,
+       "isFloating": false
+      },
+      {
+       "sel": "div.elementor-element.elementor-element-289d92e.e-con-full",
+       "text": "",
+       "position": "fixed",
+       "z": "9999",
+       "rect": {
+        "x": 1339,
+        "y": 727,
+        "w": 101,
+        "h": 154,
+        "bottom": 881,
+        "right": 1440
+       },
+       "role": null,
+       "isBanner": false,
+       "isFloating": true
+      },
+      {
+       "sel": "#ast-scroll-top",
+       "text": "Scroll to Top",
+       "position": "fixed",
+       "z": "99",
+       "rect": {
+        "x": 1379,
+        "y": 939,
+        "w": 32,
+        "h": 32,
+        "bottom": 970,
+        "right": 1410
+       },
+       "role": null,
+       "isBanner": false,
+       "isFloating": true
+      }
+     ],
+     "ctas": [
+      {
+       "sel": "button.cky-btn.cky-btn-reject",
+       "text": "Reject",
+       "href": null,
+       "rect": {
+        "x": 1230,
+        "y": 943,
+        "w": 99,
+        "h": 44,
+        "bottom": 987,
+        "right": 1329
+       }
+      },
+      {
+       "sel": "button.cky-btn.cky-btn-accept",
+       "text": "OK",
+       "href": null,
+       "rect": {
+        "x": 1337,
+        "y": 943,
+        "w": 78,
+        "h": 44,
+        "bottom": 987,
+        "right": 1415
+       }
+      },
+      {
+       "sel": "a.elementor-item.menu-link",
+       "text": "Contact",
+       "href": "/contact/",
+       "rect": {
+        "x": 997,
+        "y": -10178,
+        "w": 85,
+        "h": 46,
+        "bottom": -10132,
+        "right": 1082
+       }
+      },
+      {
+       "sel": "a.eael-creative-button.eael-creative-button--default.eael-cb-icon-position-right",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 1102,
+        "y": -10180,
+        "w": 223,
+        "h": 50,
+        "bottom": -10130,
+        "right": 1325
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 696,
+        "y": -9827,
+        "w": 614,
+        "h": 53,
+        "bottom": -9774,
+        "right": 1310
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 152,
+        "y": -7968,
+        "w": 117,
+        "h": 20,
+        "bottom": -7948,
+        "right": 269
+       }
+      },
+      {
+       "sel": "a",
+       "text": "contact page",
+       "href": "/contact/",
+       "rect": {
+        "x": 471,
+        "y": -7968,
+        "w": 97,
+        "h": 20,
+        "bottom": -7948,
+        "right": 568
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 951,
+        "y": -7113,
+        "w": 147,
+        "h": 25,
+        "bottom": -7088,
+        "right": 1098
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 883,
+        "y": -3347,
+        "w": 117,
+        "h": 20,
+        "bottom": -3327,
+        "right": 1000
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 179,
+        "y": -1157,
+        "w": 132,
+        "h": 23,
+        "bottom": -1134,
+        "right": 311
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 770,
+        "y": -89,
+        "w": 147,
+        "h": 25,
+        "bottom": -64,
+        "right": 917
+       }
+      },
+      {
+       "sel": "a",
+       "text": "contact page",
+       "href": "/contact/",
+       "rect": {
+        "x": 1169,
+        "y": -89,
+        "w": 121,
+        "h": 25,
+        "bottom": -64,
+        "right": 1290
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 420,
+        "y": 585,
+        "w": 290,
+        "h": 26,
+        "bottom": 612,
+        "right": 710
+       }
+      },
+      {
+       "sel": "a.elementor-item.menu-link",
+       "text": "Contact",
+       "href": "/contact/",
+       "rect": {
+        "x": 760,
+        "y": 712,
+        "w": 162,
+        "h": 32,
+        "bottom": 744,
+        "right": 922
+       }
+      },
+      {
+       "sel": "a.elementor-icon",
+       "text": "",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 1370,
+        "y": 737,
+        "w": 60,
+        "h": 57,
+        "bottom": 794,
+        "right": 1430
+       }
+      },
+      {
+       "sel": "a.elementor-icon",
+       "text": "",
+       "href": "/contact/#contact-form",
+       "rect": {
+        "x": 1370,
+        "y": 814,
+        "w": 60,
+        "h": 57,
+        "bottom": 871,
+        "right": 1430
+       }
+      }
+     ],
+     "chatCandidates": [],
+     "banner": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 36,
+      "bottom": 36,
+      "right": 1440
+     }
+    },
+    "overlapTest": {
+     "top": {
+      "dock": {
+       "x": 1368,
+       "y": 928,
+       "w": 56,
+       "h": 56
+      },
+      "ctaOverlaps": [
+       {
+        "sel": "button.cky-btn.cky-btn-accept",
+        "text": "OK",
+        "href": null,
+        "rect": {
+         "x": 1337,
+         "y": 943,
+         "w": 78,
+         "h": 44,
+         "bottom": 987,
+         "right": 1415
+        }
+       }
+      ],
+      "bannerOverlapsDock": true
+     },
+     "bottom": {
+      "dock": {
+       "x": 1368,
+       "y": 928,
+       "w": 56,
+       "h": 56
+      },
+      "ctaOverlaps": [
+       {
+        "sel": "button.cky-btn.cky-btn-accept",
+        "text": "OK",
+        "href": null,
+        "rect": {
+         "x": 1337,
+         "y": 943,
+         "w": 78,
+         "h": 44,
+         "bottom": 987,
+         "right": 1415
+        }
+       }
+      ],
+      "bannerOverlapsDock": true
+     }
+    },
+    "consoleErrors": [
+     "Failed to load resource: the server responded with a status of 404 (File not found)"
+    ],
+    "nonGetRequests": [
+     "POST https://www.google-analytics.com/g/collect?v=2&tid=G-7LNZ9QEQ52&gtm=45je6cg1v9289472054za208zd9289472054xf1&_p=1798647231738&gcd=13l3l3l3l1l1&npa=0&_ng=1&dma=0&cid=1276341892.1798647232&frm=0&ngs=1&pscdl=noapi&rcb=15&sr=1440x1000&uaa=x86&uab=64&uafvl=Google%2520Chrome%3B159.0.8154.113%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.113&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938468~120385423~121049589~124325908~125040403~125040411&sid=1798647232&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Ffaq%2F&dt=Plumbing%20FAQ%20for%20Littleton%20Homeowners%20%7C%20High%20Road%20Plumbing&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=604",
+     "POST https://w2-c9dea2a81a9e4d3c963d5887958afeb5.ecs.eu-west-1.on.aws/events?cee=no"
+    ]
+   },
+   "/water-heater/": {
+    "top": {
+     "innerWidth": 1440,
+     "innerHeight": 1000,
+     "scrollY": 0,
+     "docHeight": 6889,
+     "fixed": [
+      {
+       "sel": "div.cky-consent-container.cky-banner-bottom",
+       "text": "We use cookies. Privacy Policy Reject OK",
+       "position": "fixed",
+       "z": "9999999",
+       "rect": {
+        "x": 0,
+        "y": 930,
+        "w": 1440,
+        "h": 70,
+        "bottom": 1000,
+        "right": 1440
+       },
+       "role": "region",
+       "isBanner": false,
+       "isFloating": true
+      },
+      {
+       "sel": "#dsh-local-preview",
+       "text": "LOCAL PREVIEW — proposed audit fixes staged in the workspace. Forms are disabled. This is not the li",
+       "position": "sticky",
+       "z": "99999",
+       "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 36,
+        "bottom": 36,
+        "right": 1440
+       },
+       "role": null,
+       "isBanner": true,
+       "isFloating": false
+      },
+      {
+       "sel": "div.elementor-element.elementor-element-289d92e.e-con-full",
+       "text": "",
+       "position": "fixed",
+       "z": "9999",
+       "rect": {
+        "x": 1339,
+        "y": 727,
+        "w": 101,
+        "h": 154,
+        "bottom": 881,
+        "right": 1440
+       },
+       "role": null,
+       "isBanner": false,
+       "isFloating": true
+      }
+     ],
+     "ctas": [
+      {
+       "sel": "button.cky-btn.cky-btn-reject",
+       "text": "Reject",
+       "href": null,
+       "rect": {
+        "x": 1230,
+        "y": 943,
+        "w": 99,
+        "h": 44,
+        "bottom": 987,
+        "right": 1329
+       }
+      },
+      {
+       "sel": "button.cky-btn.cky-btn-accept",
+       "text": "OK",
+       "href": null,
+       "rect": {
+        "x": 1337,
+        "y": 943,
+        "w": 78,
+        "h": 44,
+        "bottom": 987,
+        "right": 1415
+       }
+      },
+      {
+       "sel": "a.elementor-item.menu-link",
+       "text": "Contact",
+       "href": "/contact/",
+       "rect": {
+        "x": 997,
+        "y": 69,
+        "w": 85,
+        "h": 46,
+        "bottom": 115,
+        "right": 1082
+       }
+      },
+      {
+       "sel": "a.eael-creative-button.eael-creative-button--default.eael-cb-icon-position-right",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 1102,
+        "y": 67,
+        "w": 223,
+        "h": 50,
+        "bottom": 117,
+        "right": 1325
+       }
+      },
+      {
+       "sel": "a.hrp-call",
+       "text": "Call (720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 110,
+        "y": 580,
+        "w": 212,
+        "h": 47,
+        "bottom": 628,
+        "right": 322
+       }
+      },
+      {
+       "sel": "a.hrp-note",
+       "text": "Send us a note",
+       "href": "#contact-form",
+       "rect": {
+        "x": 337,
+        "y": 578,
+        "w": 171,
+        "h": 51,
+        "bottom": 630,
+        "right": 508
+       }
+      },
+      {
+       "sel": "a.eael-creative-button.eael-creative-button--default.eael-cb-icon-position-right",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 120,
+        "y": 1360,
+        "w": 223,
+        "h": 50,
+        "bottom": 1410,
+        "right": 343
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 981,
+        "y": 658,
+        "w": 136,
+        "h": 21,
+        "bottom": 679,
+        "right": 1116
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 770,
+        "y": 5270,
+        "w": 147,
+        "h": 25,
+        "bottom": 5295,
+        "right": 917
+       }
+      },
+      {
+       "sel": "a.eael-creative-button.eael-creative-button--default.eael-cb-icon-position-right",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 730,
+        "y": 5395,
+        "w": 223,
+        "h": 50,
+        "bottom": 5445,
+        "right": 953
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 420,
+        "y": 6471,
+        "w": 290,
+        "h": 26,
+        "bottom": 6497,
+        "right": 710
+       }
+      },
+      {
+       "sel": "a.elementor-item.menu-link",
+       "text": "Contact",
+       "href": "/contact/",
+       "rect": {
+        "x": 760,
+        "y": 6598,
+        "w": 162,
+        "h": 32,
+        "bottom": 6630,
+        "right": 922
+       }
+      },
+      {
+       "sel": "a.elementor-icon",
+       "text": "",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 1370,
+        "y": 737,
+        "w": 60,
+        "h": 57,
+        "bottom": 794,
+        "right": 1430
+       }
+      },
+      {
+       "sel": "a.elementor-icon",
+       "text": "",
+       "href": "#contact-form",
+       "rect": {
+        "x": 1370,
+        "y": 814,
+        "w": 60,
+        "h": 57,
+        "bottom": 871,
+        "right": 1430
+       }
+      }
+     ],
+     "chatCandidates": [],
+     "banner": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 36,
+      "bottom": 36,
+      "right": 1440
+     }
+    },
+    "bottom": {
+     "innerWidth": 1440,
+     "innerHeight": 1000,
+     "scrollY": 5889,
+     "docHeight": 6891,
+     "fixed": [
+      {
+       "sel": "div.cky-consent-container.cky-banner-bottom",
+       "text": "We use cookies. Privacy Policy Reject OK",
+       "position": "fixed",
+       "z": "9999999",
+       "rect": {
+        "x": 0,
+        "y": 930,
+        "w": 1440,
+        "h": 70,
+        "bottom": 1000,
+        "right": 1440
+       },
+       "role": "region",
+       "isBanner": false,
+       "isFloating": true
+      },
+      {
+       "sel": "#dsh-local-preview",
+       "text": "LOCAL PREVIEW — proposed audit fixes staged in the workspace. Forms are disabled. This is not the li",
+       "position": "sticky",
+       "z": "99999",
+       "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 36,
+        "bottom": 36,
+        "right": 1440
+       },
+       "role": null,
+       "isBanner": true,
+       "isFloating": false
+      },
+      {
+       "sel": "div.elementor-element.elementor-element-289d92e.e-con-full",
+       "text": "",
+       "position": "fixed",
+       "z": "9999",
+       "rect": {
+        "x": 1339,
+        "y": 727,
+        "w": 101,
+        "h": 154,
+        "bottom": 881,
+        "right": 1440
+       },
+       "role": null,
+       "isBanner": false,
+       "isFloating": true
+      },
+      {
+       "sel": "#ast-scroll-top",
+       "text": "Scroll to Top",
+       "position": "fixed",
+       "z": "99",
+       "rect": {
+        "x": 1379,
+        "y": 939,
+        "w": 32,
+        "h": 32,
+        "bottom": 970,
+        "right": 1410
+       },
+       "role": null,
+       "isBanner": false,
+       "isFloating": true
+      }
+     ],
+     "ctas": [
+      {
+       "sel": "button.cky-btn.cky-btn-reject",
+       "text": "Reject",
+       "href": null,
+       "rect": {
+        "x": 1230,
+        "y": 943,
+        "w": 99,
+        "h": 44,
+        "bottom": 987,
+        "right": 1329
+       }
+      },
+      {
+       "sel": "button.cky-btn.cky-btn-accept",
+       "text": "OK",
+       "href": null,
+       "rect": {
+        "x": 1337,
+        "y": 943,
+        "w": 78,
+        "h": 44,
+        "bottom": 987,
+        "right": 1415
+       }
+      },
+      {
+       "sel": "a.elementor-item.menu-link",
+       "text": "Contact",
+       "href": "/contact/",
+       "rect": {
+        "x": 997,
+        "y": -5820,
+        "w": 85,
+        "h": 46,
+        "bottom": -5774,
+        "right": 1082
+       }
+      },
+      {
+       "sel": "a.eael-creative-button.eael-creative-button--default.eael-cb-icon-position-right",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 1102,
+        "y": -5822,
+        "w": 223,
+        "h": 50,
+        "bottom": -5772,
+        "right": 1325
+       }
+      },
+      {
+       "sel": "a.hrp-call",
+       "text": "Call (720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 110,
+        "y": -5309,
+        "w": 212,
+        "h": 47,
+        "bottom": -5261,
+        "right": 322
+       }
+      },
+      {
+       "sel": "a.hrp-note",
+       "text": "Send us a note",
+       "href": "#contact-form",
+       "rect": {
+        "x": 337,
+        "y": -5311,
+        "w": 171,
+        "h": 51,
+        "bottom": -5259,
+        "right": 508
+       }
+      },
+      {
+       "sel": "a.eael-creative-button.eael-creative-button--default.eael-cb-icon-position-right",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 120,
+        "y": -4529,
+        "w": 223,
+        "h": 50,
+        "bottom": -4479,
+        "right": 343
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 981,
+        "y": -5231,
+        "w": 136,
+        "h": 21,
+        "bottom": -5210,
+        "right": 1116
+       }
+      },
+      {
+       "sel": "a.eael-creative-button.eael-creative-button--default.eael-cb-icon-position-right",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 120,
+        "y": -1035,
+        "w": 223,
+        "h": 50,
+        "bottom": -985,
+        "right": 343
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 770,
+        "y": -617,
+        "w": 147,
+        "h": 25,
+        "bottom": -592,
+        "right": 917
+       }
+      },
+      {
+       "sel": "a.eael-creative-button.eael-creative-button--default.eael-cb-icon-position-right",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 730,
+        "y": -492,
+        "w": 223,
+        "h": 50,
+        "bottom": -442,
+        "right": 953
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 420,
+        "y": 584,
+        "w": 290,
+        "h": 26,
+        "bottom": 610,
+        "right": 710
+       }
+      },
+      {
+       "sel": "a.elementor-item.menu-link",
+       "text": "Contact",
+       "href": "/contact/",
+       "rect": {
+        "x": 760,
+        "y": 711,
+        "w": 162,
+        "h": 32,
+        "bottom": 743,
+        "right": 922
+       }
+      },
+      {
+       "sel": "a.elementor-icon",
+       "text": "",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 1370,
+        "y": 737,
+        "w": 60,
+        "h": 57,
+        "bottom": 794,
+        "right": 1430
+       }
+      },
+      {
+       "sel": "a.elementor-icon",
+       "text": "",
+       "href": "#contact-form",
+       "rect": {
+        "x": 1370,
+        "y": 814,
+        "w": 60,
+        "h": 57,
+        "bottom": 871,
+        "right": 1430
+       }
+      }
+     ],
+     "chatCandidates": [],
+     "banner": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 36,
+      "bottom": 36,
+      "right": 1440
+     }
+    },
+    "overlapTest": {
+     "top": {
+      "dock": {
+       "x": 1368,
+       "y": 928,
+       "w": 56,
+       "h": 56
+      },
+      "ctaOverlaps": [
+       {
+        "sel": "button.cky-btn.cky-btn-accept",
+        "text": "OK",
+        "href": null,
+        "rect": {
+         "x": 1337,
+         "y": 943,
+         "w": 78,
+         "h": 44,
+         "bottom": 987,
+         "right": 1415
+        }
+       }
+      ],
+      "bannerOverlapsDock": true
+     },
+     "bottom": {
+      "dock": {
+       "x": 1368,
+       "y": 928,
+       "w": 56,
+       "h": 56
+      },
+      "ctaOverlaps": [
+       {
+        "sel": "button.cky-btn.cky-btn-accept",
+        "text": "OK",
+        "href": null,
+        "rect": {
+         "x": 1337,
+         "y": 943,
+         "w": 78,
+         "h": 44,
+         "bottom": 987,
+         "right": 1415
+        }
+       }
+      ],
+      "bannerOverlapsDock": true
+     }
+    },
+    "consoleErrors": [
+     "Failed to load resource: the server responded with a status of 404 (File not found)"
+    ],
+    "nonGetRequests": [
+     "POST https://www.google-analytics.com/g/collect?v=2&tid=G-7LNZ9QEQ52&gtm=45je6ch0h2v9289472054za208zd9289472054xf1&_p=1798647240536&gcd=13l3l3l3l1l1&npa=0&_ng=1&dma=0&cid=1363452728.1798647241&frm=0&ngs=1&pscdl=noapi&rcb=10&sr=1440x1000&uaa=x86&uab=64&uafvl=Google%2520Chrome%3B159.0.8154.113%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.113&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120385423~121049589~124411062~124896446~125040403~125040411&sid=1798647240&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Fwater-heater%2F&dt=Water%20Heater%20Replacement%20and%20Repair%20in%20Littleton%2C%20CO&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=548",
+     "POST https://w2-c9dea2a81a9e4d3c963d5887958afeb5.ecs.eu-west-1.on.aws/events?cee=no"
+    ]
+   }
+  },
+  "mobile": {
+   "/": {
+    "top": {
+     "innerWidth": 390,
+     "innerHeight": 844,
+     "scrollY": 0,
+     "docHeight": 9259,
+     "fixed": [
+      {
+       "sel": "div.cky-consent-container.cky-banner-bottom",
+       "text": "We use cookies. Privacy Policy Reject OK",
+       "position": "fixed",
+       "z": "9999999",
+       "rect": {
+        "x": 0,
+        "y": 744,
+        "w": 390,
+        "h": 100,
+        "bottom": 844,
+        "right": 390
+       },
+       "role": "region",
+       "isBanner": false,
+       "isFloating": true
+      },
+      {
+       "sel": "#dsh-local-preview",
+       "text": "LOCAL PREVIEW — proposed audit fixes staged in the workspace. Forms are disabled. This is not the li",
+       "position": "sticky",
+       "z": "99999",
+       "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 75,
+        "bottom": 75,
+        "right": 390
+       },
+       "role": null,
+       "isBanner": true,
+       "isFloating": false
+      },
+      {
+       "sel": "div.elementor-element.elementor-element-289d92e.e-con-full",
+       "text": "",
+       "position": "fixed",
+       "z": "9999",
+       "rect": {
+        "x": 0,
+        "y": 581,
+        "w": 390,
+        "h": 144,
+        "bottom": 725,
+        "right": 390
+       },
+       "role": null,
+       "isBanner": false,
+       "isFloating": true
+      }
+     ],
+     "ctas": [
+      {
+       "sel": "button.cky-btn.cky-btn-reject",
+       "text": "Reject",
+       "href": null,
+       "rect": {
+        "x": 17,
+        "y": 787,
+        "w": 172,
+        "h": 44,
+        "bottom": 831,
+        "right": 189
+       }
+      },
+      {
+       "sel": "button.cky-btn.cky-btn-accept",
+       "text": "OK",
+       "href": null,
+       "rect": {
+        "x": 201,
+        "y": 787,
+        "w": 172,
+        "h": 44,
+        "bottom": 831,
+        "right": 373
+       }
+      },
+      {
+       "sel": "a.hrp-call",
+       "text": "Call (720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 20,
+        "y": 494,
+        "w": 193,
+        "h": 45,
+        "bottom": 539,
+        "right": 213
+       }
+      },
+      {
+       "sel": "a.hrp-note",
+       "text": "Send us a note",
+       "href": "#contact-form",
+       "rect": {
+        "x": 20,
+        "y": 549,
+        "w": 158,
+        "h": 49,
+        "bottom": 598,
+        "right": 178
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 154,
+        "y": 1513,
+        "w": 166,
+        "h": 47,
+        "bottom": 1560,
+        "right": 320
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 27,
+        "y": 7648,
+        "w": 117,
+        "h": 20,
+        "bottom": 7668,
+        "right": 144
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 20,
+        "y": 8186,
+        "w": 350,
+        "h": 26,
+        "bottom": 8212,
+        "right": 370
+       }
+      },
+      {
+       "sel": "a.elementor-item.menu-link",
+       "text": "Contact",
+       "href": "/contact/",
+       "rect": {
+        "x": 20,
+        "y": 8589,
+        "w": 162,
+        "h": 32,
+        "bottom": 8621,
+        "right": 182
+       }
+      },
+      {
+       "sel": "a.elementor-icon",
+       "text": "",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 325,
+        "y": 591,
+        "w": 55,
+        "h": 52,
+        "bottom": 643,
+        "right": 380
+       }
+      },
+      {
+       "sel": "a.elementor-icon",
+       "text": "",
+       "href": "#contact-form",
+       "rect": {
+        "x": 325,
+        "y": 663,
+        "w": 55,
+        "h": 52,
+        "bottom": 715,
+        "right": 380
+       }
+      }
+     ],
+     "chatCandidates": [],
+     "banner": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 75,
+      "bottom": 75,
+      "right": 390
+     }
+    },
+    "bottom": {
+     "innerWidth": 390,
+     "innerHeight": 844,
+     "scrollY": 8415,
+     "docHeight": 9425,
+     "fixed": [
+      {
+       "sel": "div.cky-consent-container.cky-banner-bottom",
+       "text": "We use cookies. Privacy Policy Reject OK",
+       "position": "fixed",
+       "z": "9999999",
+       "rect": {
+        "x": 0,
+        "y": 744,
+        "w": 390,
+        "h": 100,
+        "bottom": 844,
+        "right": 390
+       },
+       "role": "region",
+       "isBanner": false,
+       "isFloating": true
+      },
+      {
+       "sel": "#dsh-local-preview",
+       "text": "LOCAL PREVIEW — proposed audit fixes staged in the workspace. Forms are disabled. This is not the li",
+       "position": "sticky",
+       "z": "99999",
+       "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 75,
+        "bottom": 75,
+        "right": 390
+       },
+       "role": null,
+       "isBanner": true,
+       "isFloating": false
+      },
+      {
+       "sel": "div.elementor-element.elementor-element-289d92e.e-con-full",
+       "text": "",
+       "position": "fixed",
+       "z": "9999",
+       "rect": {
+        "x": 0,
+        "y": 581,
+        "w": 390,
+        "h": 144,
+        "bottom": 725,
+        "right": 390
+       },
+       "role": null,
+       "isBanner": false,
+       "isFloating": true
+      },
+      {
+       "sel": "#ast-scroll-top",
+       "text": "Scroll to Top",
+       "position": "fixed",
+       "z": "99",
+       "rect": {
+        "x": 329,
+        "y": 783,
+        "w": 32,
+        "h": 32,
+        "bottom": 814,
+        "right": 360
+       },
+       "role": null,
+       "isBanner": false,
+       "isFloating": true
+      }
+     ],
+     "ctas": [
+      {
+       "sel": "button.cky-btn.cky-btn-reject",
+       "text": "Reject",
+       "href": null,
+       "rect": {
+        "x": 17,
+        "y": 787,
+        "w": 172,
+        "h": 44,
+        "bottom": 831,
+        "right": 189
+       }
+      },
+      {
+       "sel": "button.cky-btn.cky-btn-accept",
+       "text": "OK",
+       "href": null,
+       "rect": {
+        "x": 201,
+        "y": 787,
+        "w": 172,
+        "h": 44,
+        "bottom": 831,
+        "right": 373
+       }
+      },
+      {
+       "sel": "a.hrp-call",
+       "text": "Call (720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 20,
+        "y": -7921,
+        "w": 193,
+        "h": 45,
+        "bottom": -7876,
+        "right": 213
+       }
+      },
+      {
+       "sel": "a.hrp-note",
+       "text": "Send us a note",
+       "href": "#contact-form",
+       "rect": {
+        "x": 20,
+        "y": -7866,
+        "w": 158,
+        "h": 49,
+        "bottom": -7817,
+        "right": 178
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 154,
+        "y": -6902,
+        "w": 166,
+        "h": 47,
+        "bottom": -6855,
+        "right": 320
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 27,
+        "y": -614,
+        "w": 117,
+        "h": 20,
+        "bottom": -594,
+        "right": 144
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 20,
+        "y": -64,
+        "w": 350,
+        "h": 26,
+        "bottom": -38,
+        "right": 370
+       }
+      },
+      {
+       "sel": "a.elementor-item.menu-link",
+       "text": "Contact",
+       "href": "/contact/",
+       "rect": {
+        "x": 20,
+        "y": 340,
+        "w": 162,
+        "h": 32,
+        "bottom": 372,
+        "right": 182
+       }
+      },
+      {
+       "sel": "a.elementor-icon",
+       "text": "",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 325,
+        "y": 591,
+        "w": 55,
+        "h": 52,
+        "bottom": 643,
+        "right": 380
+       }
+      },
+      {
+       "sel": "a.elementor-icon",
+       "text": "",
+       "href": "#contact-form",
+       "rect": {
+        "x": 325,
+        "y": 663,
+        "w": 55,
+        "h": 52,
+        "bottom": 715,
+        "right": 380
+       }
+      }
+     ],
+     "chatCandidates": [],
+     "banner": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 75,
+      "bottom": 75,
+      "right": 390
+     }
+    },
+    "overlapTest": {
+     "top": {
+      "dock": {
+       "x": 318,
+       "y": 772,
+       "w": 56,
+       "h": 56
+      },
+      "ctaOverlaps": [
+       {
+        "sel": "button.cky-btn.cky-btn-accept",
+        "text": "OK",
+        "href": null,
+        "rect": {
+         "x": 201,
+         "y": 787,
+         "w": 172,
+         "h": 44,
+         "bottom": 831,
+         "right": 373
+        }
+       }
+      ],
+      "bannerOverlapsDock": true
+     },
+     "bottom": {
+      "dock": {
+       "x": 318,
+       "y": 772,
+       "w": 56,
+       "h": 56
+      },
+      "ctaOverlaps": [
+       {
+        "sel": "button.cky-btn.cky-btn-accept",
+        "text": "OK",
+        "href": null,
+        "rect": {
+         "x": 201,
+         "y": 787,
+         "w": 172,
+         "h": 44,
+         "bottom": 831,
+         "right": 373
+        }
+       }
+      ],
+      "bannerOverlapsDock": true
+     }
+    },
+    "consoleErrors": [
+     "Failed to load resource: the server responded with a status of 404 (File not found)"
+    ],
+    "nonGetRequests": [
+     "POST https://www.google-analytics.com/g/collect?v=2&tid=G-7LNZ9QEQ52&gtm=45je6cg1v9289472054za208zd9289472054xf1&_p=1798647247892&gcd=13l3l3l3l1l1&npa=0&_ng=1&dma=0&cid=753464639.1798647248&frm=0&ngs=1&pscdl=noapi&rcb=7&sr=390x844&uaa=arm&uab=64&uafvl=Google%2520Chrome%3B159.0.8154.113%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.113&uam=&uamb=1&uap=iOS&uapv=18_0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~119404696~120385422~121049589~125040403~125040411&sid=1798647248&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2F&dt=Plumber%20in%20Littleton%2C%20CO%20%7C%20High%20Road%20Plumbing&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=536",
+     "POST https://w2-c9dea2a81a9e4d3c963d5887958afeb5.ecs.eu-west-1.on.aws/events?cee=no"
+    ]
+   },
+   "/contact/": {
+    "top": {
+     "innerWidth": 390,
+     "innerHeight": 844,
+     "scrollY": 0,
+     "docHeight": 4366,
+     "fixed": [
+      {
+       "sel": "div.cky-consent-container.cky-banner-bottom",
+       "text": "We use cookies. Privacy Policy Reject OK",
+       "position": "fixed",
+       "z": "9999999",
+       "rect": {
+        "x": 0,
+        "y": 744,
+        "w": 390,
+        "h": 100,
+        "bottom": 844,
+        "right": 390
+       },
+       "role": "region",
+       "isBanner": false,
+       "isFloating": true
+      },
+      {
+       "sel": "#dsh-local-preview",
+       "text": "LOCAL PREVIEW — proposed audit fixes staged in the workspace. Forms are disabled. This is not the li",
+       "position": "sticky",
+       "z": "99999",
+       "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 75,
+        "bottom": 75,
+        "right": 390
+       },
+       "role": null,
+       "isBanner": true,
+       "isFloating": false
+      },
+      {
+       "sel": "div.elementor-element.elementor-element-289d92e.e-con-full",
+       "text": "",
+       "position": "fixed",
+       "z": "9999",
+       "rect": {
+        "x": 0,
+        "y": 581,
+        "w": 390,
+        "h": 144,
+        "bottom": 725,
+        "right": 390
+       },
+       "role": null,
+       "isBanner": false,
+       "isFloating": true
+      }
+     ],
+     "ctas": [
+      {
+       "sel": "button.cky-btn.cky-btn-reject",
+       "text": "Reject",
+       "href": null,
+       "rect": {
+        "x": 17,
+        "y": 787,
+        "w": 172,
+        "h": 44,
+        "bottom": 831,
+        "right": 189
+       }
+      },
+      {
+       "sel": "button.cky-btn.cky-btn-accept",
+       "text": "OK",
+       "href": null,
+       "rect": {
+        "x": 201,
+        "y": 787,
+        "w": 172,
+        "h": 44,
+        "bottom": 831,
+        "right": 373
+       }
+      },
+      {
+       "sel": "a.eael-creative-button.eael-creative-button--default.eael-cb-icon-position-right",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 20,
+        "y": 450,
+        "w": 223,
+        "h": 50,
+        "bottom": 500,
+        "right": 243
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 173,
+        "y": 705,
+        "w": 168,
+        "h": 47,
+        "bottom": 752,
+        "right": 341
+       }
+      },
+      {
+       "sel": "a.eael-creative-button.eael-creative-button--default.eael-cb-icon-position-right",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 20,
+        "y": 2035,
+        "w": 223,
+        "h": 50,
+        "bottom": 2085,
+        "right": 243
+       }
+      },
+      {
+       "sel": "a.eael-creative-button.eael-creative-button--default.eael-cb-icon-position-right",
+       "text": "Request Estimate",
+       "href": "#contact-form",
+       "rect": {
+        "x": 10,
+        "y": 2549,
+        "w": 220,
+        "h": 50,
+        "bottom": 2599,
+        "right": 230
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 20,
+        "y": 3292,
+        "w": 350,
+        "h": 26,
+        "bottom": 3319,
+        "right": 370
+       }
+      },
+      {
+       "sel": "a.elementor-item.elementor-item-active.menu-link",
+       "text": "Contact",
+       "href": "/contact/",
+       "rect": {
+        "x": 20,
+        "y": 3696,
+        "w": 162,
+        "h": 32,
+        "bottom": 3728,
+        "right": 182
+       }
+      },
+      {
+       "sel": "a.elementor-icon",
+       "text": "",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 325,
+        "y": 591,
+        "w": 55,
+        "h": 52,
+        "bottom": 643,
+        "right": 380
+       }
+      },
+      {
+       "sel": "a.elementor-icon",
+       "text": "",
+       "href": "#contact-form",
+       "rect": {
+        "x": 325,
+        "y": 663,
+        "w": 55,
+        "h": 52,
+        "bottom": 715,
+        "right": 380
+       }
+      }
+     ],
+     "chatCandidates": [],
+     "banner": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 75,
+      "bottom": 75,
+      "right": 390
+     }
+    },
+    "bottom": {
+     "innerWidth": 390,
+     "innerHeight": 844,
+     "scrollY": 3522,
+     "docHeight": 4378,
+     "fixed": [
+      {
+       "sel": "div.cky-consent-container.cky-banner-bottom",
+       "text": "We use cookies. Privacy Policy Reject OK",
+       "position": "fixed",
+       "z": "9999999",
+       "rect": {
+        "x": 0,
+        "y": 744,
+        "w": 390,
+        "h": 100,
+        "bottom": 844,
+        "right": 390
+       },
+       "role": "region",
+       "isBanner": false,
+       "isFloating": true
+      },
+      {
+       "sel": "#dsh-local-preview",
+       "text": "LOCAL PREVIEW — proposed audit fixes staged in the workspace. Forms are disabled. This is not the li",
+       "position": "sticky",
+       "z": "99999",
+       "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 75,
+        "bottom": 75,
+        "right": 390
+       },
+       "role": null,
+       "isBanner": true,
+       "isFloating": false
+      },
+      {
+       "sel": "div.elementor-element.elementor-element-289d92e.e-con-full",
+       "text": "",
+       "position": "fixed",
+       "z": "9999",
+       "rect": {
+        "x": 0,
+        "y": 581,
+        "w": 390,
+        "h": 144,
+        "bottom": 725,
+        "right": 390
+       },
+       "role": null,
+       "isBanner": false,
+       "isFloating": true
+      },
+      {
+       "sel": "#ast-scroll-top",
+       "text": "Scroll to Top",
+       "position": "fixed",
+       "z": "99",
+       "rect": {
+        "x": 329,
+        "y": 783,
+        "w": 32,
+        "h": 32,
+        "bottom": 814,
+        "right": 360
+       },
+       "role": null,
+       "isBanner": false,
+       "isFloating": true
+      }
+     ],
+     "ctas": [
+      {
+       "sel": "button.cky-btn.cky-btn-reject",
+       "text": "Reject",
+       "href": null,
+       "rect": {
+        "x": 17,
+        "y": 787,
+        "w": 172,
+        "h": 44,
+        "bottom": 831,
+        "right": 189
+       }
+      },
+      {
+       "sel": "button.cky-btn.cky-btn-accept",
+       "text": "OK",
+       "href": null,
+       "rect": {
+        "x": 201,
+        "y": 787,
+        "w": 172,
+        "h": 44,
+        "bottom": 831,
+        "right": 373
+       }
+      },
+      {
+       "sel": "a.eael-creative-button.eael-creative-button--default.eael-cb-icon-position-right",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 20,
+        "y": -3072,
+        "w": 223,
+        "h": 50,
+        "bottom": -3022,
+        "right": 243
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 173,
+        "y": -2817,
+        "w": 168,
+        "h": 47,
+        "bottom": -2770,
+        "right": 341
+       }
+      },
+      {
+       "sel": "a.eael-creative-button.eael-creative-button--default.eael-cb-icon-position-right",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 20,
+        "y": -1487,
+        "w": 223,
+        "h": 50,
+        "bottom": -1437,
+        "right": 243
+       }
+      },
+      {
+       "sel": "a.eael-creative-button.eael-creative-button--default.eael-cb-icon-position-right",
+       "text": "Request Estimate",
+       "href": "#contact-form",
+       "rect": {
+        "x": 10,
+        "y": -973,
+        "w": 220,
+        "h": 50,
+        "bottom": -923,
+        "right": 230
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 20,
+        "y": -218,
+        "w": 350,
+        "h": 26,
+        "bottom": -191,
+        "right": 370
+       }
+      },
+      {
+       "sel": "a.elementor-item.elementor-item-active.menu-link",
+       "text": "Contact",
+       "href": "/contact/",
+       "rect": {
+        "x": 20,
+        "y": 186,
+        "w": 162,
+        "h": 32,
+        "bottom": 218,
+        "right": 182
+       }
+      },
+      {
+       "sel": "a.elementor-icon",
+       "text": "",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 325,
+        "y": 591,
+        "w": 55,
+        "h": 52,
+        "bottom": 643,
+        "right": 380
+       }
+      },
+      {
+       "sel": "a.elementor-icon",
+       "text": "",
+       "href": "#contact-form",
+       "rect": {
+        "x": 325,
+        "y": 663,
+        "w": 55,
+        "h": 52,
+        "bottom": 715,
+        "right": 380
+       }
+      }
+     ],
+     "chatCandidates": [],
+     "banner": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 75,
+      "bottom": 75,
+      "right": 390
+     }
+    },
+    "overlapTest": {
+     "top": {
+      "dock": {
+       "x": 318,
+       "y": 772,
+       "w": 56,
+       "h": 56
+      },
+      "ctaOverlaps": [
+       {
+        "sel": "button.cky-btn.cky-btn-accept",
+        "text": "OK",
+        "href": null,
+        "rect": {
+         "x": 201,
+         "y": 787,
+         "w": 172,
+         "h": 44,
+         "bottom": 831,
+         "right": 373
+        }
+       }
+      ],
+      "bannerOverlapsDock": true
+     },
+     "bottom": {
+      "dock": {
+       "x": 318,
+       "y": 772,
+       "w": 56,
+       "h": 56
+      },
+      "ctaOverlaps": [
+       {
+        "sel": "button.cky-btn.cky-btn-accept",
+        "text": "OK",
+        "href": null,
+        "rect": {
+         "x": 201,
+         "y": 787,
+         "w": 172,
+         "h": 44,
+         "bottom": 831,
+         "right": 373
+        }
+       }
+      ],
+      "bannerOverlapsDock": true
+     }
+    },
+    "consoleErrors": [
+     "Failed to load resource: the server responded with a status of 404 (File not found)"
+    ],
+    "nonGetRequests": [
+     "POST https://www.google-analytics.com/g/collect?v=2&tid=G-7LNZ9QEQ52&gtm=45je6cg1h1v9289472054za208zd9289472054xf1&_p=1798647255509&gcd=13l3l3l3l1l1&npa=0&_ng=1&dma=0&cid=64063816.1798647256&frm=0&ngs=1&pscdl=noapi&rcb=9&sr=390x844&uaa=arm&uab=64&uafvl=Google%2520Chrome%3B159.0.8154.113%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.113&uam=&uamb=1&uap=iOS&uapv=18_0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938468~120385423~121049589~124411064~124896444~125040403~125040411&sid=1798647255&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Fcontact%2F&dt=Contact%20High%20Road%20Plumbing%20%7C%20Littleton%2C%20CO%20Plumber&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=538",
+     "POST https://w2-c9dea2a81a9e4d3c963d5887958afeb5.ecs.eu-west-1.on.aws/events?cee=no"
+    ]
+   },
+   "/faq/": {
+    "top": {
+     "innerWidth": 390,
+     "innerHeight": 844,
+     "scrollY": 0,
+     "docHeight": 14994,
+     "fixed": [
+      {
+       "sel": "div.cky-consent-container.cky-banner-bottom",
+       "text": "We use cookies. Privacy Policy Reject OK",
+       "position": "fixed",
+       "z": "9999999",
+       "rect": {
+        "x": 0,
+        "y": 744,
+        "w": 390,
+        "h": 100,
+        "bottom": 844,
+        "right": 390
+       },
+       "role": "region",
+       "isBanner": false,
+       "isFloating": true
+      },
+      {
+       "sel": "#dsh-local-preview",
+       "text": "LOCAL PREVIEW — proposed audit fixes staged in the workspace. Forms are disabled. This is not the li",
+       "position": "sticky",
+       "z": "99999",
+       "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 75,
+        "bottom": 75,
+        "right": 390
+       },
+       "role": null,
+       "isBanner": true,
+       "isFloating": false
+      },
+      {
+       "sel": "div.elementor-element.elementor-element-289d92e.e-con-full",
+       "text": "",
+       "position": "fixed",
+       "z": "9999",
+       "rect": {
+        "x": 0,
+        "y": 581,
+        "w": 390,
+        "h": 144,
+        "bottom": 725,
+        "right": 390
+       },
+       "role": null,
+       "isBanner": false,
+       "isFloating": true
+      }
+     ],
+     "ctas": [
+      {
+       "sel": "button.cky-btn.cky-btn-reject",
+       "text": "Reject",
+       "href": null,
+       "rect": {
+        "x": 17,
+        "y": 787,
+        "w": 172,
+        "h": 44,
+        "bottom": 831,
+        "right": 189
+       }
+      },
+      {
+       "sel": "button.cky-btn.cky-btn-accept",
+       "text": "OK",
+       "href": null,
+       "rect": {
+        "x": 201,
+        "y": 787,
+        "w": 172,
+        "h": 44,
+        "bottom": 831,
+        "right": 373
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 156,
+        "y": 508,
+        "w": 200,
+        "h": 46,
+        "bottom": 554,
+        "right": 356
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 62,
+        "y": 2673,
+        "w": 117,
+        "h": 20,
+        "bottom": 2693,
+        "right": 179
+       }
+      },
+      {
+       "sel": "a",
+       "text": "contact page",
+       "href": "/contact/",
+       "rect": {
+        "x": 58,
+        "y": 2700,
+        "w": 97,
+        "h": 20,
+        "bottom": 2720,
+        "right": 155
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 210,
+        "y": 3522,
+        "w": 117,
+        "h": 20,
+        "bottom": 3542,
+        "right": 327
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 78,
+        "y": 8926,
+        "w": 117,
+        "h": 20,
+        "bottom": 8946,
+        "right": 196
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 91,
+        "y": 12070,
+        "w": 117,
+        "h": 20,
+        "bottom": 12090,
+        "right": 208
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 54,
+        "y": 13362,
+        "w": 117,
+        "h": 20,
+        "bottom": 13382,
+        "right": 171
+       }
+      },
+      {
+       "sel": "a",
+       "text": "contact page",
+       "href": "/contact/",
+       "rect": {
+        "x": 74,
+        "y": 13389,
+        "w": 97,
+        "h": 20,
+        "bottom": 13409,
+        "right": 171
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 20,
+        "y": 13920,
+        "w": 350,
+        "h": 26,
+        "bottom": 13946,
+        "right": 370
+       }
+      },
+      {
+       "sel": "a.elementor-item.menu-link",
+       "text": "Contact",
+       "href": "/contact/",
+       "rect": {
+        "x": 20,
+        "y": 14324,
+        "w": 162,
+        "h": 32,
+        "bottom": 14356,
+        "right": 182
+       }
+      },
+      {
+       "sel": "a.elementor-icon",
+       "text": "",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 325,
+        "y": 591,
+        "w": 55,
+        "h": 52,
+        "bottom": 643,
+        "right": 380
+       }
+      },
+      {
+       "sel": "a.elementor-icon",
+       "text": "",
+       "href": "/contact/#contact-form",
+       "rect": {
+        "x": 325,
+        "y": 663,
+        "w": 55,
+        "h": 52,
+        "bottom": 715,
+        "right": 380
+       }
+      }
+     ],
+     "chatCandidates": [],
+     "banner": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 75,
+      "bottom": 75,
+      "right": 390
+     }
+    },
+    "bottom": {
+     "innerWidth": 390,
+     "innerHeight": 844,
+     "scrollY": 14150,
+     "docHeight": 15325,
+     "fixed": [
+      {
+       "sel": "div.cky-consent-container.cky-banner-bottom",
+       "text": "We use cookies. Privacy Policy Reject OK",
+       "position": "fixed",
+       "z": "9999999",
+       "rect": {
+        "x": 0,
+        "y": 744,
+        "w": 390,
+        "h": 100,
+        "bottom": 844,
+        "right": 390
+       },
+       "role": "region",
+       "isBanner": false,
+       "isFloating": true
+      },
+      {
+       "sel": "#dsh-local-preview",
+       "text": "LOCAL PREVIEW — proposed audit fixes staged in the workspace. Forms are disabled. This is not the li",
+       "position": "sticky",
+       "z": "99999",
+       "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 75,
+        "bottom": 75,
+        "right": 390
+       },
+       "role": null,
+       "isBanner": true,
+       "isFloating": false
+      },
+      {
+       "sel": "div.elementor-element.elementor-element-289d92e.e-con-full",
+       "text": "",
+       "position": "fixed",
+       "z": "9999",
+       "rect": {
+        "x": 0,
+        "y": 581,
+        "w": 390,
+        "h": 144,
+        "bottom": 725,
+        "right": 390
+       },
+       "role": null,
+       "isBanner": false,
+       "isFloating": true
+      },
+      {
+       "sel": "#ast-scroll-top",
+       "text": "Scroll to Top",
+       "position": "fixed",
+       "z": "99",
+       "rect": {
+        "x": 329,
+        "y": 783,
+        "w": 32,
+        "h": 32,
+        "bottom": 814,
+        "right": 360
+       },
+       "role": null,
+       "isBanner": false,
+       "isFloating": true
+      }
+     ],
+     "ctas": [
+      {
+       "sel": "button.cky-btn.cky-btn-reject",
+       "text": "Reject",
+       "href": null,
+       "rect": {
+        "x": 17,
+        "y": 787,
+        "w": 172,
+        "h": 44,
+        "bottom": 831,
+        "right": 189
+       }
+      },
+      {
+       "sel": "button.cky-btn.cky-btn-accept",
+       "text": "OK",
+       "href": null,
+       "rect": {
+        "x": 201,
+        "y": 787,
+        "w": 172,
+        "h": 44,
+        "bottom": 831,
+        "right": 373
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 156,
+        "y": -13642,
+        "w": 200,
+        "h": 46,
+        "bottom": -13596,
+        "right": 356
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 62,
+        "y": -11465,
+        "w": 117,
+        "h": 20,
+        "bottom": -11445,
+        "right": 179
+       }
+      },
+      {
+       "sel": "a",
+       "text": "contact page",
+       "href": "/contact/",
+       "rect": {
+        "x": 58,
+        "y": -11438,
+        "w": 97,
+        "h": 20,
+        "bottom": -11418,
+        "right": 155
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 210,
+        "y": -10486,
+        "w": 117,
+        "h": 20,
+        "bottom": -10466,
+        "right": 327
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 78,
+        "y": -5059,
+        "w": 117,
+        "h": 20,
+        "bottom": -5039,
+        "right": 196
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 91,
+        "y": -1903,
+        "w": 117,
+        "h": 20,
+        "bottom": -1883,
+        "right": 208
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 54,
+        "y": -469,
+        "w": 117,
+        "h": 20,
+        "bottom": -449,
+        "right": 171
+       }
+      },
+      {
+       "sel": "a",
+       "text": "contact page",
+       "href": "/contact/",
+       "rect": {
+        "x": 74,
+        "y": -442,
+        "w": 97,
+        "h": 20,
+        "bottom": -422,
+        "right": 171
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 20,
+        "y": 101,
+        "w": 350,
+        "h": 26,
+        "bottom": 128,
+        "right": 370
+       }
+      },
+      {
+       "sel": "a.elementor-item.menu-link",
+       "text": "Contact",
+       "href": "/contact/",
+       "rect": {
+        "x": 20,
+        "y": 505,
+        "w": 162,
+        "h": 32,
+        "bottom": 537,
+        "right": 182
+       }
+      },
+      {
+       "sel": "a.elementor-icon",
+       "text": "",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 325,
+        "y": 591,
+        "w": 55,
+        "h": 52,
+        "bottom": 643,
+        "right": 380
+       }
+      },
+      {
+       "sel": "a.elementor-icon",
+       "text": "",
+       "href": "/contact/#contact-form",
+       "rect": {
+        "x": 325,
+        "y": 663,
+        "w": 55,
+        "h": 52,
+        "bottom": 715,
+        "right": 380
+       }
+      }
+     ],
+     "chatCandidates": [],
+     "banner": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 75,
+      "bottom": 75,
+      "right": 390
+     }
+    },
+    "overlapTest": {
+     "top": {
+      "dock": {
+       "x": 318,
+       "y": 772,
+       "w": 56,
+       "h": 56
+      },
+      "ctaOverlaps": [
+       {
+        "sel": "button.cky-btn.cky-btn-accept",
+        "text": "OK",
+        "href": null,
+        "rect": {
+         "x": 201,
+         "y": 787,
+         "w": 172,
+         "h": 44,
+         "bottom": 831,
+         "right": 373
+        }
+       }
+      ],
+      "bannerOverlapsDock": true
+     },
+     "bottom": {
+      "dock": {
+       "x": 318,
+       "y": 772,
+       "w": 56,
+       "h": 56
+      },
+      "ctaOverlaps": [
+       {
+        "sel": "button.cky-btn.cky-btn-accept",
+        "text": "OK",
+        "href": null,
+        "rect": {
+         "x": 201,
+         "y": 787,
+         "w": 172,
+         "h": 44,
+         "bottom": 831,
+         "right": 373
+        }
+       }
+      ],
+      "bannerOverlapsDock": true
+     }
+    },
+    "consoleErrors": [
+     "Failed to load resource: the server responded with a status of 404 (File not found)"
+    ],
+    "nonGetRequests": [
+     "POST https://www.google-analytics.com/g/collect?v=2&tid=G-7LNZ9QEQ52&gtm=45je6cg1v9289472054za208zd9289472054xf1&_p=1798647262455&gcd=13l3l3l3l1l1&npa=0&_ng=1&dma=0&cid=1176150839.1798647263&frm=0&ngs=1&pscdl=noapi&rcb=4&sr=390x844&uaa=arm&uab=64&uafvl=Google%2520Chrome%3B159.0.8154.113%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.113&uam=&uamb=1&uap=iOS&uapv=18_0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938468~119404696~120385423~121049589~124411063~125040403~125040411&sid=1798647262&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Ffaq%2F&dt=Plumbing%20FAQ%20for%20Littleton%20Homeowners%20%7C%20High%20Road%20Plumbing&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=530",
+     "POST https://w2-c9dea2a81a9e4d3c963d5887958afeb5.ecs.eu-west-1.on.aws/events?cee=no"
+    ]
+   },
+   "/water-heater/": {
+    "top": {
+     "innerWidth": 390,
+     "innerHeight": 844,
+     "scrollY": 0,
+     "docHeight": 10308,
+     "fixed": [
+      {
+       "sel": "div.cky-consent-container.cky-banner-bottom",
+       "text": "We use cookies. Privacy Policy Reject OK",
+       "position": "fixed",
+       "z": "9999999",
+       "rect": {
+        "x": 0,
+        "y": 744,
+        "w": 390,
+        "h": 100,
+        "bottom": 844,
+        "right": 390
+       },
+       "role": "region",
+       "isBanner": false,
+       "isFloating": true
+      },
+      {
+       "sel": "#dsh-local-preview",
+       "text": "LOCAL PREVIEW — proposed audit fixes staged in the workspace. Forms are disabled. This is not the li",
+       "position": "sticky",
+       "z": "99999",
+       "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 75,
+        "bottom": 75,
+        "right": 390
+       },
+       "role": null,
+       "isBanner": true,
+       "isFloating": false
+      },
+      {
+       "sel": "div.elementor-element.elementor-element-289d92e.e-con-full",
+       "text": "",
+       "position": "fixed",
+       "z": "9999",
+       "rect": {
+        "x": 0,
+        "y": 581,
+        "w": 390,
+        "h": 144,
+        "bottom": 725,
+        "right": 390
+       },
+       "role": null,
+       "isBanner": false,
+       "isFloating": true
+      }
+     ],
+     "ctas": [
+      {
+       "sel": "button.cky-btn.cky-btn-reject",
+       "text": "Reject",
+       "href": null,
+       "rect": {
+        "x": 17,
+        "y": 787,
+        "w": 172,
+        "h": 44,
+        "bottom": 831,
+        "right": 189
+       }
+      },
+      {
+       "sel": "button.cky-btn.cky-btn-accept",
+       "text": "OK",
+       "href": null,
+       "rect": {
+        "x": 201,
+        "y": 787,
+        "w": 172,
+        "h": 44,
+        "bottom": 831,
+        "right": 373
+       }
+      },
+      {
+       "sel": "a.hrp-call",
+       "text": "Call (720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 20,
+        "y": 559,
+        "w": 193,
+        "h": 45,
+        "bottom": 604,
+        "right": 213
+       }
+      },
+      {
+       "sel": "a.hrp-note",
+       "text": "Send us a note",
+       "href": "#contact-form",
+       "rect": {
+        "x": 20,
+        "y": 614,
+        "w": 158,
+        "h": 49,
+        "bottom": 662,
+        "right": 178
+       }
+      },
+      {
+       "sel": "a.eael-creative-button.eael-creative-button--default.eael-cb-icon-position-right",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 30,
+        "y": 1557,
+        "w": 223,
+        "h": 50,
+        "bottom": 1607,
+        "right": 253
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 154,
+        "y": 2172,
+        "w": 166,
+        "h": 47,
+        "bottom": 2219,
+        "right": 320
+       }
+      },
+      {
+       "sel": "a.eael-creative-button.eael-creative-button--default.eael-cb-icon-position-right",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 30,
+        "y": 3764,
+        "w": 223,
+        "h": 50,
+        "bottom": 3814,
+        "right": 253
+       }
+      },
+      {
+       "sel": "a.eael-creative-button.eael-creative-button--default.eael-cb-icon-position-right",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 30,
+        "y": 7141,
+        "w": 223,
+        "h": 50,
+        "bottom": 7191,
+        "right": 253
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 53,
+        "y": 7854,
+        "w": 117,
+        "h": 20,
+        "bottom": 7874,
+        "right": 171
+       }
+      },
+      {
+       "sel": "a.eael-creative-button.eael-creative-button--default.eael-cb-icon-position-right",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 84,
+        "y": 7987,
+        "w": 223,
+        "h": 50,
+        "bottom": 8037,
+        "right": 306
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 20,
+        "y": 9234,
+        "w": 350,
+        "h": 26,
+        "bottom": 9261,
+        "right": 370
+       }
+      },
+      {
+       "sel": "a.elementor-item.menu-link",
+       "text": "Contact",
+       "href": "/contact/",
+       "rect": {
+        "x": 20,
+        "y": 9638,
+        "w": 162,
+        "h": 32,
+        "bottom": 9670,
+        "right": 182
+       }
+      },
+      {
+       "sel": "a.elementor-icon",
+       "text": "",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 325,
+        "y": 591,
+        "w": 55,
+        "h": 52,
+        "bottom": 643,
+        "right": 380
+       }
+      },
+      {
+       "sel": "a.elementor-icon",
+       "text": "",
+       "href": "#contact-form",
+       "rect": {
+        "x": 325,
+        "y": 663,
+        "w": 55,
+        "h": 52,
+        "bottom": 715,
+        "right": 380
+       }
+      }
+     ],
+     "chatCandidates": [],
+     "banner": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 75,
+      "bottom": 75,
+      "right": 390
+     }
+    },
+    "bottom": {
+     "innerWidth": 390,
+     "innerHeight": 844,
+     "scrollY": 9464,
+     "docHeight": 10474,
+     "fixed": [
+      {
+       "sel": "div.cky-consent-container.cky-banner-bottom",
+       "text": "We use cookies. Privacy Policy Reject OK",
+       "position": "fixed",
+       "z": "9999999",
+       "rect": {
+        "x": 0,
+        "y": 744,
+        "w": 390,
+        "h": 100,
+        "bottom": 844,
+        "right": 390
+       },
+       "role": "region",
+       "isBanner": false,
+       "isFloating": true
+      },
+      {
+       "sel": "#dsh-local-preview",
+       "text": "LOCAL PREVIEW — proposed audit fixes staged in the workspace. Forms are disabled. This is not the li",
+       "position": "sticky",
+       "z": "99999",
+       "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 75,
+        "bottom": 75,
+        "right": 390
+       },
+       "role": null,
+       "isBanner": true,
+       "isFloating": false
+      },
+      {
+       "sel": "div.elementor-element.elementor-element-289d92e.e-con-full",
+       "text": "",
+       "position": "fixed",
+       "z": "9999",
+       "rect": {
+        "x": 0,
+        "y": 581,
+        "w": 390,
+        "h": 144,
+        "bottom": 725,
+        "right": 390
+       },
+       "role": null,
+       "isBanner": false,
+       "isFloating": true
+      },
+      {
+       "sel": "#ast-scroll-top",
+       "text": "Scroll to Top",
+       "position": "fixed",
+       "z": "99",
+       "rect": {
+        "x": 329,
+        "y": 783,
+        "w": 32,
+        "h": 32,
+        "bottom": 814,
+        "right": 360
+       },
+       "role": null,
+       "isBanner": false,
+       "isFloating": true
+      }
+     ],
+     "ctas": [
+      {
+       "sel": "button.cky-btn.cky-btn-reject",
+       "text": "Reject",
+       "href": null,
+       "rect": {
+        "x": 17,
+        "y": 787,
+        "w": 172,
+        "h": 44,
+        "bottom": 831,
+        "right": 189
+       }
+      },
+      {
+       "sel": "button.cky-btn.cky-btn-accept",
+       "text": "OK",
+       "href": null,
+       "rect": {
+        "x": 201,
+        "y": 787,
+        "w": 172,
+        "h": 44,
+        "bottom": 831,
+        "right": 373
+       }
+      },
+      {
+       "sel": "a.hrp-call",
+       "text": "Call (720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 20,
+        "y": -8905,
+        "w": 193,
+        "h": 45,
+        "bottom": -8860,
+        "right": 213
+       }
+      },
+      {
+       "sel": "a.hrp-note",
+       "text": "Send us a note",
+       "href": "#contact-form",
+       "rect": {
+        "x": 20,
+        "y": -8850,
+        "w": 158,
+        "h": 49,
+        "bottom": -8802,
+        "right": 178
+       }
+      },
+      {
+       "sel": "a.eael-creative-button.eael-creative-button--default.eael-cb-icon-position-right",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 30,
+        "y": -7907,
+        "w": 223,
+        "h": 50,
+        "bottom": -7857,
+        "right": 253
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 154,
+        "y": -7292,
+        "w": 166,
+        "h": 47,
+        "bottom": -7245,
+        "right": 320
+       }
+      },
+      {
+       "sel": "a.eael-creative-button.eael-creative-button--default.eael-cb-icon-position-right",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 30,
+        "y": -5700,
+        "w": 223,
+        "h": 50,
+        "bottom": -5650,
+        "right": 253
+       }
+      },
+      {
+       "sel": "a.eael-creative-button.eael-creative-button--default.eael-cb-icon-position-right",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 30,
+        "y": -2299,
+        "w": 223,
+        "h": 50,
+        "bottom": -2249,
+        "right": 253
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 53,
+        "y": -1456,
+        "w": 117,
+        "h": 20,
+        "bottom": -1436,
+        "right": 171
+       }
+      },
+      {
+       "sel": "a.eael-creative-button.eael-creative-button--default.eael-cb-icon-position-right",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 84,
+        "y": -1324,
+        "w": 223,
+        "h": 50,
+        "bottom": -1274,
+        "right": 306
+       }
+      },
+      {
+       "sel": "a",
+       "text": "(720) 263-1345",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 20,
+        "y": -64,
+        "w": 350,
+        "h": 26,
+        "bottom": -38,
+        "right": 370
+       }
+      },
+      {
+       "sel": "a.elementor-item.menu-link",
+       "text": "Contact",
+       "href": "/contact/",
+       "rect": {
+        "x": 20,
+        "y": 339,
+        "w": 162,
+        "h": 32,
+        "bottom": 371,
+        "right": 182
+       }
+      },
+      {
+       "sel": "a.elementor-icon",
+       "text": "",
+       "href": "tel:+17202631345",
+       "rect": {
+        "x": 325,
+        "y": 591,
+        "w": 55,
+        "h": 52,
+        "bottom": 643,
+        "right": 380
+       }
+      },
+      {
+       "sel": "a.elementor-icon",
+       "text": "",
+       "href": "#contact-form",
+       "rect": {
+        "x": 325,
+        "y": 663,
+        "w": 55,
+        "h": 52,
+        "bottom": 715,
+        "right": 380
+       }
+      }
+     ],
+     "chatCandidates": [],
+     "banner": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 75,
+      "bottom": 75,
+      "right": 390
+     }
+    },
+    "overlapTest": {
+     "top": {
+      "dock": {
+       "x": 318,
+       "y": 772,
+       "w": 56,
+       "h": 56
+      },
+      "ctaOverlaps": [
+       {
+        "sel": "button.cky-btn.cky-btn-accept",
+        "text": "OK",
+        "href": null,
+        "rect": {
+         "x": 201,
+         "y": 787,
+         "w": 172,
+         "h": 44,
+         "bottom": 831,
+         "right": 373
+        }
+       }
+      ],
+      "bannerOverlapsDock": true
+     },
+     "bottom": {
+      "dock": {
+       "x": 318,
+       "y": 772,
+       "w": 56,
+       "h": 56
+      },
+      "ctaOverlaps": [
+       {
+        "sel": "button.cky-btn.cky-btn-accept",
+        "text": "OK",
+        "href": null,
+        "rect": {
+         "x": 201,
+         "y": 787,
+         "w": 172,
+         "h": 44,
+         "bottom": 831,
+         "right": 373
+        }
+       }
+      ],
+      "bannerOverlapsDock": true
+     }
+    },
+    "consoleErrors": [
+     "Failed to load resource: the server responded with a status of 404 (File not found)"
+    ],
+    "nonGetRequests": [
+     "POST https://www.google-analytics.com/g/collect?v=2&tid=G-7LNZ9QEQ52&gtm=45je6cg1v9289472054za208zd9289472054xf1&_p=1798647269937&gcd=13l3l3l3l1l1&npa=0&_ng=1&dma=0&cid=826102118.1798647270&frm=0&ngs=1&pscdl=noapi&rcb=3&sr=390x844&uaa=arm&uab=64&uafvl=Google%2520Chrome%3B159.0.8154.113%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.113&uam=&uamb=1&uap=iOS&uapv=18_0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938466~115938468~119404697~120385423~121049589~124896445~125040403~125040411&sid=1798647270&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Fwater-heater%2F&dt=Water%20Heater%20Replacement%20and%20Repair%20in%20Littleton%2C%20CO&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=581",
+     "POST https://w2-c9dea2a81a9e4d3c963d5887958afeb5.ecs.eu-west-1.on.aws/events?cee=no"
+    ]
+   }
+  }
+ },
+ "checks": {},
+ "summary": {
+  "viewports": {
+   "desktop": {
+    "pagesChecked": [
+     "/",
+     "/contact/",
+     "/faq/",
+     "/water-heater/"
+    ],
+    "fixedOrSticky": [
+     "div.cky-consent-container.cky-banner-bottom fixed",
+     "#dsh-local-preview sticky",
+     "div.elementor-element.elementor-element-289d92e.e-con-full fixed",
+     "#ast-scroll-top fixed"
+    ],
+    "noCtaOverlapAtTop": false,
+    "noCtaOverlapAtBottom": false
+   },
+   "mobile": {
+    "pagesChecked": [
+     "/",
+     "/contact/",
+     "/faq/",
+     "/water-heater/"
+    ],
+    "fixedOrSticky": [
+     "div.cky-consent-container.cky-banner-bottom fixed",
+     "#dsh-local-preview sticky",
+     "div.elementor-element.elementor-element-289d92e.e-con-full fixed",
+     "#ast-scroll-top fixed"
+    ],
+    "noCtaOverlapAtTop": false,
+    "noCtaOverlapAtBottom": false
+   }
+  },
+  "ok": true
+ }
+}

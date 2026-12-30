@@ -1,0 +1,150 @@
+{
+ "schema": "hrp-live-chat-config/1",
+ "version": "1.0.0",
+ "generatedAt": "2026-12-30T16:25:01.536282+00:00",
+ "status": "staged_local_preview",
+ "live": false,
+ "published": false,
+ "activated": false,
+ "ownerApproved": false,
+ "ownerApprovalRequired": true,
+ "site": "https://www.highroadplumbing.com",
+ "siteglue": {
+  "channel": "chat",
+  "stagingId": "e4908a1d-f981-4636-b4e7-83f3e252ff1b",
+  "createdAt": "2026-12-30T16:12:38.851Z",
+  "crawlId": "a50654d4-e445-4df9-bd8b-565209706df8",
+  "origin": "https://www.highroadplumbing.com",
+  "staged": true,
+  "live": false,
+  "provisioned": false,
+  "activated": false,
+  "sent": false,
+  "published": false,
+  "liveService": false,
+  "status": "staged",
+  "note": "Staged, not live. Explicit owner approval is required before anyone can provision a live chat widget. Nothing was sent, published, provisioned, or activated."
+ },
+ "brand": {
+  "name": "High Road Plumbing",
+  "phoneDisplay": "(720) 263-1345",
+  "phoneHref": "tel:+17202631345",
+  "email": "kaleb@highroadplumbing.com"
+ },
+ "assistant": {
+  "name": "High Road Plumbing chat",
+  "previewBadge": "LOCAL PREVIEW",
+  "greeting": "Hi! I can answer questions from High Road Plumbing's public FAQ and contact page. This is a local preview — nothing you type is sent.",
+  "notice": "LOCAL PREVIEW — answers come from the public FAQ and contact page. No messages are sent.",
+  "fallback": "I don't have a sourced answer for that. Please call (720) 263-1345 or send us a note from the contact page so a person can help.",
+  "clarify": "I'm not sure which answer fits. Could you add a detail, or call (720) 263-1345?",
+  "maxAnswerChars": 1400,
+  "showSource": true
+ },
+ "quickQuestionIds": [
+  "hrp-faq-005",
+  "hrp-faq-006",
+  "hrp-faq-008",
+  "hrp-faq-010"
+ ],
+ "handoff": {
+  "enabled": true,
+  "alwaysVisible": true,
+  "label": "Talk to a person",
+  "reply": "A person needs to help with that. Call (720) 263-1345, email kaleb@highroadplumbing.com, or send us a note from the contact page.",
+  "methods": [
+   {
+    "type": "phone",
+    "label": "Call (720) 263-1345",
+    "href": "tel:+17202631345"
+   },
+   {
+    "type": "email",
+    "label": "kaleb@highroadplumbing.com",
+    "href": "mailto:kaleb@highroadplumbing.com"
+   },
+   {
+    "type": "contact_form",
+    "label": "Send us a note",
+    "href": "/contact/#contact-form"
+   }
+  ],
+  "triggers": [
+   "visitor asks for a person, a human, a real person, or staff",
+   "question is not covered by a confident knowledge-base match",
+   "question is ambiguous with two close matches",
+   "visitor asks for a binding price quote, availability, an appointment time, or arrival window",
+   "emergency or urgent situation (burst pipe, major leak, sewage backup, no hot water, gas smell)",
+   "complaint, dispute, legal, insurance, warranty or medical question",
+   "visitor asks about something that changes over time (open now, today's availability)"
+  ],
+  "urgentLine": "Burst pipe, big leak or a backup? Shut the water off if you can, then call (720) 263-1345. Urgent calls get priority.",
+  "gasLine": "If you smell gas, leave the building without touching switches or lighting anything, then call 911 or your gas utility once you are well away.",
+  "hours": "Mon to Fri 8 AM to 6 PM; Sat 9 AM to 3 PM; closed Sunday. Outside these hours, leave a message and we will get back to you as soon as we can.",
+  "deliveryConfigured": false,
+  "deliveryNote": "No chat routing, live-agent queue, CRM sync, or outbound message delivery is configured. Handoff links are user-initiated phone, email and contact-form links only."
+ },
+ "leadCapture": {
+  "configured": false,
+  "mode": "user-initiated handoff only",
+  "note": "The preview does not collect or transmit contact details. Leads go through the existing phone number or the live site contact form; no chat lead store, CRM sync, or outbound message exists in this stage."
+ },
+ "placement": {
+  "recommended": "bottom-left floating launcher; lifted above the CookieYes bottom bar while it is visible",
+  "launcherSizePx": 56,
+  "edgeGapPx": 16,
+  "gapAboveCookiePx": 12,
+  "zIndex": 9998,
+  "existingDockSelector": ".elementor-element-289d92e",
+  "existingDockNote": "The live theme already has a fixed bottom-right call + \"Send us a note\" dock (two 55x52 mobile / 60x57 desktop icons). Its full-width mobile container has pointer-events:none; only the two icon links are interactive.",
+  "rejected": [
+   {
+    "position": "bottom-right at 16px",
+    "reason": "Overlaps the existing fixed call/send dock above the fold and the CookieYes OK button while the banner is showing (measured)."
+   },
+   {
+    "position": "stacked directly above the existing dock",
+    "reason": "Overlaps the full-width phone CTA on /faq/ at 390x844 (measured at 390px viewport)."
+   }
+  ],
+  "evidence": [
+   "layout-check.json",
+   "placement-eval.json",
+   "layout/*.png",
+   "test-report.json"
+  ],
+  "verifiedViewports": [
+   "390x844 mobile",
+   "1440x1000 desktop"
+  ],
+  "verifiedPages": [
+   "/",
+   "/contact/",
+   "/faq/",
+   "/water-heater/"
+  ]
+ },
+ "guardrails": [
+  "Answer only with a matching item in knowledge-base.json; never compose a new factual claim.",
+  "Every answer shows its source URL.",
+  "If no confident match, show the fallback and the handoff options. Do not guess.",
+  "Never quote a price, availability, arrival window, licence detail, warranty term, or review that is not in the stored answer text.",
+  "Never ask for or store payment card data, passwords, or other sensitive personal information.",
+  "Escalate urgent issues to the phone number; repeat the published gas-leak guidance.",
+  "This stage is local preview only: nothing was published, installed, activated, or sent."
+ ],
+ "notConfigured": [
+  "live chat widget provisioning / activation (SiteGlue stage_live_chat returned staged, live:false)",
+  "SiteGlue owner verification (previous checks reported owner OAuth is not configured)",
+  "live-agent routing or inbox",
+  "chat lead capture, CRM sync, email/SMS delivery",
+  "WordPress theme access (the Astra child theme source is not in this repo)",
+  "owner approval of the FAQ knowledge base and embed placement"
+ ],
+ "activationRequirements": [
+  "Owner reviews and approves the FAQ knowledge base, handoff copy, and placement.",
+  "Owner verification is completed for SiteGlue provisioning (SiteGlue currently cannot activate the widget).",
+  "WordPress/Astra child-theme access is provided to insert the embed snippet before </body>.",
+  "After any live install: re-check the launcher on 390px and 1440px viewports and confirm no CTA overlap; confirm no messages leave the page until a real backend is configured."
+ ]
+}

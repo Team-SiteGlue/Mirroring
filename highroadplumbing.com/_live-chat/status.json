@@ -1,0 +1,63 @@
+{
+ "stage": "add-live-chat",
+ "skillVersion": "Version 4, 2026-12-29",
+ "skillContentSha256": "1911211e5ff7920c29118f4da828fa3a71d3c544fe262ed3ccb23e7a4f8c63cc",
+ "at": "2026-12-30T16:25:01.537364+00:00",
+ "site": "https://www.highroadplumbing.com",
+ "status": "staged_local_preview",
+ "live": false,
+ "ownerApproved": false,
+ "stagingId": "e4908a1d-f981-4636-b4e7-83f3e252ff1b",
+ "crawlId": "a50654d4-e445-4df9-bd8b-565209706df8",
+ "kbQuestions": 130,
+ "layoutCheck": {
+  "file": "layout-check.json",
+  "supportingFile": "placement-eval.json",
+  "chosen": "bottom-left launcher, lifted above CookieYes bar while visible",
+  "launcherSizePx": 56,
+  "edgeGapPx": 16,
+  "gapAboveCookiePx": 12
+ },
+ "testReport": {
+  "file": "test-report.json",
+  "summary": {
+   "total": 94,
+   "passed": 94,
+   "failed": 0
+  },
+  "at": "2026-12-30T16:31:40.052Z",
+  "viewports": [
+   "390x844",
+   "1440x1000"
+  ],
+  "pages": [
+   "/",
+   "/contact/",
+   "/faq/",
+   "/water-heater/"
+  ]
+ },
+ "deliverables": {
+  "knowledgeBase": "knowledge-base.json",
+  "config": "chat-config.json",
+  "widget": "widget.js",
+  "data": "chat-data.js",
+  "css": "widget.css",
+  "snippet": "embed-snippet.html",
+  "preview": "preview.html"
+ },
+ "staged": true,
+ "provisioned": false,
+ "activated": false,
+ "sent": false,
+ "published": false,
+ "ownerApprovalRequired": true,
+ "knowledgeBaseCounts": {
+  "faq": "111",
+  "contact_page_facts": 3,
+  "curated_variants": 4,
+  "service_starters": 12,
+  "total": 130
+ },
+ "layoutProbeNote": "layout-check.json is the initial pre-widget probe; test-report.json records the final widget geometry after wiring."
+}

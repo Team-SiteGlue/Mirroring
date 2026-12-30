@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>High Road Plumbing — live chat staging preview (not live)</title>
+<link rel="stylesheet" href="widget.css">
+<style>
+  :root { color-scheme: light; }
+  html { background: #eef5f4; }
+  body { margin: 0; background: #eef5f4; color: #0b2b2f; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.55; }
+  .hrp-page { max-width: 840px; margin: 0 auto; padding: 28px 22px 150px; }
+  .eyebrow { display: inline-block; margin: 0 0 8px; padding: 4px 9px; border-radius: 4px; background: #111; color: #fff; font-size: 12px; font-weight: 700; letter-spacing: .08em; }
+  h1 { margin: 0 0 8px; font-size: clamp(28px, 5vw, 44px); line-height: 1.1; color: #084953; }
+  h2 { margin: 30px 0 8px; font-size: 21px; color: #084953; }
+  p { margin: 8px 0; }
+  .lead { font-size: 18px; }
+  .card { background: #fff; border: 1px solid #cfdedf; border-radius: 12px; padding: 16px 18px; margin: 14px 0; }
+  .status { border-left: 4px solid #FFB03A; }
+  .status code { font-size: 13px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; margin: 10px 0; }
+  .stamp { display: inline-block; padding: 2px 7px; border-radius: 4px; background: #064d56; color: #fff; font-size: 12px; font-weight: 700; }
+  .warn { background: #FFF6DD; border: 1px solid #F0DDA9; }
+  ul { margin: 6px 0; padding-left: 22px; }
+  li { margin: 3px 0; }
+  a { color: #084953; }
+  code { background: #e7efee; padding: 1px 4px; border-radius: 3px; overflow-wrap: anywhere; }
+  table { border-collapse: collapse; width: 100%; margin-top: 8px; }
+  th, td { border-bottom: 1px solid #d5e2e2; padding: 6px 8px; text-align: left; vertical-align: top; font-size: 14px; }
+  th { color: #31555a; font-size: 12px; letter-spacing: .03em; text-transform: uppercase; }
+  .footer { margin-top: 28px; font-size: 12px; color: #4b6366; }
+  @media (max-width: 480px) { .hrp-page { padding: 18px 16px 130px; } }
+</style>
+</head>
+<body>
+<main class="hrp-page">
+  <p class="eyebrow">LOCAL PREVIEW · NOT INSTALLED · NOT LIVE</p>
+  <h1>High Road Plumbing live chat — staging preview</h1>
+  <p class="lead">A staged AI chat widget for owner review. It was built from High Road Plumbing's public FAQ and contact page by the <strong>add-live-chat</strong> skill (Version 4, 2026-12-29). Nothing here is published, provisioned, activated, or sent.</p>
+
+  <div class="card status">
+    <strong>SiteGlue stage record</strong><br>
+    <code>stage_live_chat</code> returned <code>staged: true</code>, <code>live: false</code>, <code>provisioned: false</code>, <code>activated: false</code>, <code>ownerApproved: false</code>.<br>
+    stagingId <code>e4908a1d-f981-4636-b4e7-83f3e252ff1b</code> · crawlId <code>a50654d4-e445-4df9-bd8b-565209706df8</code><br>
+    Created 2026-12-30T16:12:38Z · owner approval still required.
+  </div>
+
+  <h2>Try the staged widget</h2>
+  <p>Use the round <strong>PREVIEW</strong> chat button at the <strong>bottom-left</strong> of this page. It is positioned above the CookieYes bar while that bar is showing and above nothing else. The live theme's own call/send dock stays bottom-right and is not blocked.</p>
+  <div class="grid">
+    <div class="card"><strong>Bounded answers</strong><br>Only the 130 answer entries in <a href="knowledge-base.json">knowledge-base.json</a>. No matching answer → human handoff.</div>
+    <div class="card"><strong>Always shows a source</strong><br>Every answer links back to the live page it came from (FAQ or service page).</div>
+    <div class="card"><strong>Offline only</strong><br>The widget makes no network requests, stores nothing, and sends no messages. Lead delivery is not configured.</div>
+  </div>
+  <p>Suggested prompts: “What are your business hours?”, “How much does water heater repair cost in Littleton, CO?”, “Where are you located?”, or try something it cannot answer like “Can you come tomorrow at 3pm?” — it should hand off instead of guessing.</p>
+  <p>You can also open the <a href="../">local preview home page</a> or the <a href="../faq/">FAQ page</a>: the same snippet is wired into all 44 local preview pages, not into the live site.</p>
+
+  <h2>What is staged</h2>
+  <table>
+    <thead><tr><th>File</th><th>What it is</th></tr></thead>
+    <tbody>
+      <tr><td><a href="knowledge-base.json">knowledge-base.json</a></td><td>130 answer entries: 111 unique FAQPage Q&amp;As (from 22 live FAQ pages, 117 pairs → 111 unique), 3 contact-page facts, 4 curated starter variants, 12 service-lead starters. Each has a source URL.</td></tr>
+      <tr><td><a href="chat-config.json">chat-config.json</a></td><td>Bot copy, handoff methods and triggers, guardrails, placement settings, stage IDs, activation requirements.</td></tr>
+      <tr><td><a href="widget.js">widget.js</a> + <a href="widget.css">widget.css</a> + <a href="chat-data.js">chat-data.js</a></td><td>The dependency-free staged widget and its offline data bundle.</td></tr>
+      <tr><td><a href="embed-snippet.html">embed-snippet.html</a></td><td>The three-line embed snippet for the site footer — staged, not in the live theme.</td></tr>
+      <tr><td><a href="README.md">README.md</a> · <a href="APPROVAL.md">APPROVAL.md</a></td><td>How to review; what the owner must approve before anything can go live.</td></tr>
+      <tr><td><a href="test-report.json">test-report.json</a></td><td>Browser test run: 94/94 checks passed at 390×844 and 1440×1000.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Layout check (measured, not assumed)</h2>
+  <ul>
+    <li>The live theme already has a fixed bottom-right dock: <em>Call (720) 263-1345</em> and <em>Send us a note</em>. A bottom-right chat launcher would sit on top of it.</li>
+    <li>Stacking above that dock overlaps the full-width phone CTA on <code>/faq/</code> at 390px wide.</li>
+    <li>Chosen: bottom-left launcher, lifted above the CookieYes bar while it shows. No measured overlap with call, note, form, tel links, cookie controls, or the existing dock on <code>/</code>, <code>/contact/</code>, <code>/faq/</code>, <code>/water-heater/</code> at 390×844 and 1440×1000.</li>
+    <li>When opened, the preview panel sits above the CookieYes accessibility button (z-index 500000) so that it does not cover the input.</li>
+  </ul>
+  <p>Screens: <a href="layout/mobile-chat-launcher.png">mobile launcher</a> · <a href="layout/mobile-chat-open-answered.png">mobile chat open</a> · <a href="layout/desktop-chat-launcher.png">desktop launcher</a> · <a href="layout/desktop-chat-open-answered.png">desktop chat open</a>.</p>
+
+  <h2>Not done — on purpose</h2>
+  <ul>
+    <li>No live-site change, no WordPress edit, no deployment, no DNS change.</li>
+    <li>No live chat widget provisioned or activated; SiteGlue <code>stage_live_chat</code> returns <code>live: false</code>.</li>
+    <li>No live-agent queue, CRM sync, chat transcript storage, email/SMS delivery, or chat lead capture configured.</li>
+    <li>No owner approval yet — see <a href="APPROVAL.md">APPROVAL.md</a> for the decision list.</li>
+  </ul>
+
+  <p class="footer">Local preview only · High Road Plumbing · public facts from highroadplumbing.com as verified 2026-12-30 · This page is <code>noindex, nofollow</code> and its forms are disabled.</p>
+</main>
+<script src="chat-data.js" defer></script>
+<script src="widget.js" defer></script>
+</body>
+</html>

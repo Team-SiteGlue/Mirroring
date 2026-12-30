@@ -1,0 +1,975 @@
+{
+ "base": "http://127.0.0.1:4784",
+ "at": "2026-12-30T16:31:40.052Z",
+ "viewports": {
+  "mobile": {
+   "layout": {
+    "/": {
+     "cookieVisibleLauncher": {
+      "x": 16,
+      "y": 676,
+      "w": 56,
+      "h": 56,
+      "bottom": 732,
+      "right": 72
+     },
+     "cookieVisibleCookie": {
+      "x": 0,
+      "y": 744,
+      "w": 390,
+      "h": 100,
+      "bottom": 844,
+      "right": 390
+     },
+     "cookieHiddenLauncher": {
+      "x": 16,
+      "y": 772,
+      "w": 56,
+      "h": 56,
+      "bottom": 828,
+      "right": 72
+     },
+     "bottomScrollOverlaps": {
+      "ctas": [],
+      "dockKids": [],
+      "cookie": false
+     },
+     "topAtCenter": "hrp-chat-root-child",
+     "consoleErrorsAfterWidget": [],
+     "pageErrors": []
+    },
+    "/contact/": {
+     "cookieVisibleLauncher": {
+      "x": 16,
+      "y": 676,
+      "w": 56,
+      "h": 56,
+      "bottom": 732,
+      "right": 72
+     },
+     "cookieVisibleCookie": {
+      "x": 0,
+      "y": 744,
+      "w": 390,
+      "h": 100,
+      "bottom": 844,
+      "right": 390
+     },
+     "cookieHiddenLauncher": {
+      "x": 16,
+      "y": 772,
+      "w": 56,
+      "h": 56,
+      "bottom": 828,
+      "right": 72
+     },
+     "bottomScrollOverlaps": {
+      "ctas": [],
+      "dockKids": [],
+      "cookie": false
+     },
+     "topAtCenter": "hrp-chat-root-child",
+     "consoleErrorsAfterWidget": [],
+     "pageErrors": []
+    },
+    "/faq/": {
+     "cookieVisibleLauncher": {
+      "x": 16,
+      "y": 676,
+      "w": 56,
+      "h": 56,
+      "bottom": 732,
+      "right": 72
+     },
+     "cookieVisibleCookie": {
+      "x": 0,
+      "y": 744,
+      "w": 390,
+      "h": 100,
+      "bottom": 844,
+      "right": 390
+     },
+     "cookieHiddenLauncher": {
+      "x": 16,
+      "y": 772,
+      "w": 56,
+      "h": 56,
+      "bottom": 828,
+      "right": 72
+     },
+     "bottomScrollOverlaps": {
+      "ctas": [],
+      "dockKids": [],
+      "cookie": false
+     },
+     "topAtCenter": "hrp-chat-root-child",
+     "consoleErrorsAfterWidget": [],
+     "pageErrors": []
+    },
+    "/water-heater/": {
+     "cookieVisibleLauncher": {
+      "x": 16,
+      "y": 676,
+      "w": 56,
+      "h": 56,
+      "bottom": 732,
+      "right": 72
+     },
+     "cookieVisibleCookie": {
+      "x": 0,
+      "y": 744,
+      "w": 390,
+      "h": 100,
+      "bottom": 844,
+      "right": 390
+     },
+     "cookieHiddenLauncher": {
+      "x": 16,
+      "y": 772,
+      "w": 56,
+      "h": 56,
+      "bottom": 828,
+      "right": 72
+     },
+     "bottomScrollOverlaps": {
+      "ctas": [],
+      "dockKids": [],
+      "cookie": false
+     },
+     "topAtCenter": "hrp-chat-root-child",
+     "consoleErrorsAfterWidget": [],
+     "pageErrors": []
+    }
+   },
+   "chat": {
+    "greeting": "Hi! I can answer questions from High Road Plumbing's public FAQ and contact page. This is a local preview — nothing you type is sent.",
+    "chipCount": 4,
+    "lastSource": "https://www.highroadplumbing.com/water-heater/",
+    "conversationText": "Hi! I can answer questions from High Road Plumbing's public FAQ and contact page. This is a local preview — nothing you type is sent.What are your business hours?Monday to Friday, 8:00 AM to 6:00 PM. Saturday, 9:00 AM to 3:00 PM. Closed Sunday. Urgent calls get priority.Source: www.highroadplumbing.com/faq/How much does water heater repair cost in Littleton, CO?It depends on the part that’s failing. Smaller repairs like a drain valve or T&P (temperature and pressure) valve are usually quick and affordable. Components like gas valves, pilot assemblies, or heat exchangers are more involved and can be a bigger investment. We’ll always diagnose the issue first and give you an upfront price before doing any work, so you know what you’re dealing with either way.Source: www.highroadplumbing.com/water-heater/Can you come tomorrow at 3pm?I don't have a sourced answer for that. Please call (720) 263-1345 or send us a note from the contact page so a person can help.What is your phone number?Call (720) 263-1345.Source: www.highroadplumbing.com/contact/Where are you located?Our office is at 7345 S Pierce St, Suite 100C, Littleton, CO 80128.Source: www.highroadplumbing.com/contact/I want to talk to a personA person needs to help with that. Call (720) 263-1345, email kaleb@highroadplumbing.com, or send us a note from the contact page.",
+    "screenshot": "layout/mobile-chat-open-answered.png"
+   }
+  },
+  "desktop": {
+   "layout": {
+    "/": {
+     "cookieVisibleLauncher": {
+      "x": 16,
+      "y": 862,
+      "w": 56,
+      "h": 56,
+      "bottom": 918,
+      "right": 72
+     },
+     "cookieVisibleCookie": {
+      "x": 0,
+      "y": 930,
+      "w": 1440,
+      "h": 70,
+      "bottom": 1000,
+      "right": 1440
+     },
+     "cookieHiddenLauncher": {
+      "x": 16,
+      "y": 928,
+      "w": 56,
+      "h": 56,
+      "bottom": 984,
+      "right": 72
+     },
+     "bottomScrollOverlaps": {
+      "ctas": [],
+      "dockKids": [],
+      "cookie": false
+     },
+     "topAtCenter": "hrp-chat-root-child",
+     "consoleErrorsAfterWidget": [],
+     "pageErrors": []
+    },
+    "/contact/": {
+     "cookieVisibleLauncher": {
+      "x": 16,
+      "y": 862,
+      "w": 56,
+      "h": 56,
+      "bottom": 918,
+      "right": 72
+     },
+     "cookieVisibleCookie": {
+      "x": 0,
+      "y": 930,
+      "w": 1440,
+      "h": 70,
+      "bottom": 1000,
+      "right": 1440
+     },
+     "cookieHiddenLauncher": {
+      "x": 16,
+      "y": 928,
+      "w": 56,
+      "h": 56,
+      "bottom": 984,
+      "right": 72
+     },
+     "bottomScrollOverlaps": {
+      "ctas": [],
+      "dockKids": [],
+      "cookie": false
+     },
+     "topAtCenter": "hrp-chat-root-child",
+     "consoleErrorsAfterWidget": [],
+     "pageErrors": []
+    },
+    "/faq/": {
+     "cookieVisibleLauncher": {
+      "x": 16,
+      "y": 862,
+      "w": 56,
+      "h": 56,
+      "bottom": 918,
+      "right": 72
+     },
+     "cookieVisibleCookie": {
+      "x": 0,
+      "y": 930,
+      "w": 1440,
+      "h": 70,
+      "bottom": 1000,
+      "right": 1440
+     },
+     "cookieHiddenLauncher": {
+      "x": 16,
+      "y": 928,
+      "w": 56,
+      "h": 56,
+      "bottom": 984,
+      "right": 72
+     },
+     "bottomScrollOverlaps": {
+      "ctas": [],
+      "dockKids": [],
+      "cookie": false
+     },
+     "topAtCenter": "hrp-chat-root-child",
+     "consoleErrorsAfterWidget": [],
+     "pageErrors": []
+    },
+    "/water-heater/": {
+     "cookieVisibleLauncher": {
+      "x": 16,
+      "y": 862,
+      "w": 56,
+      "h": 56,
+      "bottom": 918,
+      "right": 72
+     },
+     "cookieVisibleCookie": {
+      "x": 0,
+      "y": 930,
+      "w": 1440,
+      "h": 70,
+      "bottom": 1000,
+      "right": 1440
+     },
+     "cookieHiddenLauncher": {
+      "x": 16,
+      "y": 928,
+      "w": 56,
+      "h": 56,
+      "bottom": 984,
+      "right": 72
+     },
+     "bottomScrollOverlaps": {
+      "ctas": [],
+      "dockKids": [],
+      "cookie": false
+     },
+     "topAtCenter": "hrp-chat-root-child",
+     "consoleErrorsAfterWidget": [],
+     "pageErrors": []
+    }
+   },
+   "chat": {
+    "greeting": "Hi! I can answer questions from High Road Plumbing's public FAQ and contact page. This is a local preview — nothing you type is sent.",
+    "chipCount": 4,
+    "lastSource": "https://www.highroadplumbing.com/water-heater/",
+    "conversationText": "Hi! I can answer questions from High Road Plumbing's public FAQ and contact page. This is a local preview — nothing you type is sent.What are your business hours?Monday to Friday, 8:00 AM to 6:00 PM. Saturday, 9:00 AM to 3:00 PM. Closed Sunday. Urgent calls get priority.Source: www.highroadplumbing.com/faq/How much does water heater repair cost in Littleton, CO?It depends on the part that’s failing. Smaller repairs like a drain valve or T&P (temperature and pressure) valve are usually quick and affordable. Components like gas valves, pilot assemblies, or heat exchangers are more involved and can be a bigger investment. We’ll always diagnose the issue first and give you an upfront price before doing any work, so you know what you’re dealing with either way.Source: www.highroadplumbing.com/water-heater/Can you come tomorrow at 3pm?I don't have a sourced answer for that. Please call (720) 263-1345 or send us a note from the contact page so a person can help.What is your phone number?Call (720) 263-1345.Source: www.highroadplumbing.com/contact/Where are you located?Our office is at 7345 S Pierce St, Suite 100C, Littleton, CO 80128.Source: www.highroadplumbing.com/contact/I want to talk to a personA person needs to help with that. Call (720) 263-1345, email kaleb@highroadplumbing.com, or send us a note from the contact page.",
+    "screenshot": "layout/desktop-chat-open-answered.png"
+   }
+  }
+ },
+ "tests": [
+  {
+   "name": "mobile /: staged snippet is wired into the preview page",
+   "pass": true
+  },
+  {
+   "name": "mobile /: launcher rendered",
+   "pass": true,
+   "detail": {
+    "x": 16,
+    "y": 676,
+    "w": 56,
+    "h": 56,
+    "bottom": 732,
+    "right": 72
+   }
+  },
+  {
+   "name": "mobile /: launcher clear of CTAs with cookie banner showing",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "mobile /: launcher clear of cookie + call/send dock",
+   "pass": true,
+   "detail": {
+    "dock": [],
+    "cookie": false,
+    "cookieRect": {
+     "x": 0,
+     "y": 744,
+     "w": 390,
+     "h": 100,
+     "bottom": 844,
+     "right": 390
+    }
+   }
+  },
+  {
+   "name": "mobile /: launcher is the top element at its centre",
+   "pass": true,
+   "detail": "hrp-chat-root-child"
+  },
+  {
+   "name": "mobile /: launcher clear of CTAs after cookie hidden",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "mobile /: launcher repositioned after cookie hidden",
+   "pass": true,
+   "detail": {
+    "before": 732,
+    "after": 828
+   }
+  },
+  {
+   "name": "mobile /: launcher clear of CTAs at bottom of page",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "mobile chat opens",
+   "pass": true,
+   "detail": {
+    "hidden": false,
+    "expanded": "true"
+   }
+  },
+  {
+   "name": "mobile greeting includes preview disclosure",
+   "pass": true,
+   "detail": "Hi! I can answer questions from High Road Plumbing's public FAQ and contact page. This is a local preview — nothing you "
+  },
+  {
+   "name": "mobile quick-question chips present",
+   "pass": true,
+   "detail": 4
+  },
+  {
+   "name": "mobile hours chip answers from FAQ",
+   "pass": true,
+   "detail": "Monday to Friday, 8:00 AM to 6:00 PM. Saturday, 9:00 AM to 3:00 PM. Closed Sunday. Urgent calls get priority."
+  },
+  {
+   "name": "mobile hours answer cites source",
+   "pass": true,
+   "detail": "https://www.highroadplumbing.com/faq/"
+  },
+  {
+   "name": "mobile free-text cost question matched a sourced FAQ answer",
+   "pass": true,
+   "detail": {
+    "answer": "It depends on the part that’s failing. Smaller repairs like a drain valve or T&P (temperature and pressure) valve are usually quick and affo",
+    "source": "https://www.highroadplumbing.com/water-heater/",
+    "expected": "https://www.highroadplumbing.com/water-heater/"
+   }
+  },
+  {
+   "name": "mobile unsupported availability question falls back to handoff",
+   "pass": true,
+   "detail": "I don't have a sourced answer for that. Please call (720) 263-1345 or send us a note from the contact page so a person can help."
+  },
+  {
+   "name": "mobile phone-number fact answered",
+   "pass": true,
+   "detail": "Call (720) 263-1345."
+  },
+  {
+   "name": "mobile address fact answered from contact page",
+   "pass": true,
+   "detail": "Our office is at 7345 S Pierce St, Suite 100C, Littleton, CO 80128."
+  },
+  {
+   "name": "mobile explicit human request hands off",
+   "pass": true,
+   "detail": "A person needs to help with that. Call (720) 263-1345, email kaleb@highroadplumbing.com, or send us a note from the contact page."
+  },
+  {
+   "name": "mobile handoff links available",
+   "pass": true,
+   "detail": [
+    "tel:+17202631345",
+    "mailto:kaleb@highroadplumbing.com",
+    "/contact/#contact-form"
+   ]
+  },
+  {
+   "name": "mobile chat interaction requested no chat network endpoints",
+   "pass": true,
+   "detail": {
+    "newByType": [
+     "font https://fonts.gstatic.com/s/plusjakartasans/v12/LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWu",
+     "fetch https://www.google-analytics.com/g/collect?v=2&tid=G-7LNZ9QEQ52&gtm=45je6cg1v9289472054za2"
+    ]
+   }
+  },
+  {
+   "name": "mobile no widget console errors during flow",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "mobile no uncaught page errors during flow",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "mobile Escape closes and returns launcher",
+   "pass": true,
+   "detail": {
+    "hidden": true,
+    "expanded": "false"
+   }
+  },
+  {
+   "name": "mobile /contact/: staged snippet is wired into the preview page",
+   "pass": true
+  },
+  {
+   "name": "mobile /contact/: launcher rendered",
+   "pass": true,
+   "detail": {
+    "x": 16,
+    "y": 676,
+    "w": 56,
+    "h": 56,
+    "bottom": 732,
+    "right": 72
+   }
+  },
+  {
+   "name": "mobile /contact/: launcher clear of CTAs with cookie banner showing",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "mobile /contact/: launcher clear of cookie + call/send dock",
+   "pass": true,
+   "detail": {
+    "dock": [],
+    "cookie": false,
+    "cookieRect": {
+     "x": 0,
+     "y": 744,
+     "w": 390,
+     "h": 100,
+     "bottom": 844,
+     "right": 390
+    }
+   }
+  },
+  {
+   "name": "mobile /contact/: launcher is the top element at its centre",
+   "pass": true,
+   "detail": "hrp-chat-root-child"
+  },
+  {
+   "name": "mobile /contact/: launcher clear of CTAs after cookie hidden",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "mobile /contact/: launcher repositioned after cookie hidden",
+   "pass": true,
+   "detail": {
+    "before": 732,
+    "after": 828
+   }
+  },
+  {
+   "name": "mobile /contact/: launcher clear of CTAs at bottom of page",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "mobile /faq/: staged snippet is wired into the preview page",
+   "pass": true
+  },
+  {
+   "name": "mobile /faq/: launcher rendered",
+   "pass": true,
+   "detail": {
+    "x": 16,
+    "y": 676,
+    "w": 56,
+    "h": 56,
+    "bottom": 732,
+    "right": 72
+   }
+  },
+  {
+   "name": "mobile /faq/: launcher clear of CTAs with cookie banner showing",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "mobile /faq/: launcher clear of cookie + call/send dock",
+   "pass": true,
+   "detail": {
+    "dock": [],
+    "cookie": false,
+    "cookieRect": {
+     "x": 0,
+     "y": 744,
+     "w": 390,
+     "h": 100,
+     "bottom": 844,
+     "right": 390
+    }
+   }
+  },
+  {
+   "name": "mobile /faq/: launcher is the top element at its centre",
+   "pass": true,
+   "detail": "hrp-chat-root-child"
+  },
+  {
+   "name": "mobile /faq/: launcher clear of CTAs after cookie hidden",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "mobile /faq/: launcher repositioned after cookie hidden",
+   "pass": true,
+   "detail": {
+    "before": 732,
+    "after": 828
+   }
+  },
+  {
+   "name": "mobile /faq/: launcher clear of CTAs at bottom of page",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "mobile /water-heater/: staged snippet is wired into the preview page",
+   "pass": true
+  },
+  {
+   "name": "mobile /water-heater/: launcher rendered",
+   "pass": true,
+   "detail": {
+    "x": 16,
+    "y": 676,
+    "w": 56,
+    "h": 56,
+    "bottom": 732,
+    "right": 72
+   }
+  },
+  {
+   "name": "mobile /water-heater/: launcher clear of CTAs with cookie banner showing",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "mobile /water-heater/: launcher clear of cookie + call/send dock",
+   "pass": true,
+   "detail": {
+    "dock": [],
+    "cookie": false,
+    "cookieRect": {
+     "x": 0,
+     "y": 744,
+     "w": 390,
+     "h": 100,
+     "bottom": 844,
+     "right": 390
+    }
+   }
+  },
+  {
+   "name": "mobile /water-heater/: launcher is the top element at its centre",
+   "pass": true,
+   "detail": "hrp-chat-root-child"
+  },
+  {
+   "name": "mobile /water-heater/: launcher clear of CTAs after cookie hidden",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "mobile /water-heater/: launcher repositioned after cookie hidden",
+   "pass": true,
+   "detail": {
+    "before": 732,
+    "after": 828
+   }
+  },
+  {
+   "name": "mobile /water-heater/: launcher clear of CTAs at bottom of page",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "desktop /: staged snippet is wired into the preview page",
+   "pass": true
+  },
+  {
+   "name": "desktop /: launcher rendered",
+   "pass": true,
+   "detail": {
+    "x": 16,
+    "y": 862,
+    "w": 56,
+    "h": 56,
+    "bottom": 918,
+    "right": 72
+   }
+  },
+  {
+   "name": "desktop /: launcher clear of CTAs with cookie banner showing",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "desktop /: launcher clear of cookie + call/send dock",
+   "pass": true,
+   "detail": {
+    "dock": [],
+    "cookie": false,
+    "cookieRect": {
+     "x": 0,
+     "y": 930,
+     "w": 1440,
+     "h": 70,
+     "bottom": 1000,
+     "right": 1440
+    }
+   }
+  },
+  {
+   "name": "desktop /: launcher is the top element at its centre",
+   "pass": true,
+   "detail": "hrp-chat-root-child"
+  },
+  {
+   "name": "desktop /: launcher clear of CTAs after cookie hidden",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "desktop /: launcher repositioned after cookie hidden",
+   "pass": true,
+   "detail": {
+    "before": 918,
+    "after": 984
+   }
+  },
+  {
+   "name": "desktop /: launcher clear of CTAs at bottom of page",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "desktop chat opens",
+   "pass": true,
+   "detail": {
+    "hidden": false,
+    "expanded": "true"
+   }
+  },
+  {
+   "name": "desktop greeting includes preview disclosure",
+   "pass": true,
+   "detail": "Hi! I can answer questions from High Road Plumbing's public FAQ and contact page. This is a local preview — nothing you "
+  },
+  {
+   "name": "desktop quick-question chips present",
+   "pass": true,
+   "detail": 4
+  },
+  {
+   "name": "desktop hours chip answers from FAQ",
+   "pass": true,
+   "detail": "Monday to Friday, 8:00 AM to 6:00 PM. Saturday, 9:00 AM to 3:00 PM. Closed Sunday. Urgent calls get priority."
+  },
+  {
+   "name": "desktop hours answer cites source",
+   "pass": true,
+   "detail": "https://www.highroadplumbing.com/faq/"
+  },
+  {
+   "name": "desktop free-text cost question matched a sourced FAQ answer",
+   "pass": true,
+   "detail": {
+    "answer": "It depends on the part that’s failing. Smaller repairs like a drain valve or T&P (temperature and pressure) valve are usually quick and affo",
+    "source": "https://www.highroadplumbing.com/water-heater/",
+    "expected": "https://www.highroadplumbing.com/water-heater/"
+   }
+  },
+  {
+   "name": "desktop unsupported availability question falls back to handoff",
+   "pass": true,
+   "detail": "I don't have a sourced answer for that. Please call (720) 263-1345 or send us a note from the contact page so a person can help."
+  },
+  {
+   "name": "desktop phone-number fact answered",
+   "pass": true,
+   "detail": "Call (720) 263-1345."
+  },
+  {
+   "name": "desktop address fact answered from contact page",
+   "pass": true,
+   "detail": "Our office is at 7345 S Pierce St, Suite 100C, Littleton, CO 80128."
+  },
+  {
+   "name": "desktop explicit human request hands off",
+   "pass": true,
+   "detail": "A person needs to help with that. Call (720) 263-1345, email kaleb@highroadplumbing.com, or send us a note from the contact page."
+  },
+  {
+   "name": "desktop handoff links available",
+   "pass": true,
+   "detail": [
+    "tel:+17202631345",
+    "mailto:kaleb@highroadplumbing.com",
+    "/contact/#contact-form"
+   ]
+  },
+  {
+   "name": "desktop chat interaction requested no chat network endpoints",
+   "pass": true,
+   "detail": {
+    "newByType": [
+     "font https://fonts.gstatic.com/s/plusjakartasans/v12/LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWu",
+     "fetch https://www.google-analytics.com/g/collect?v=2&tid=G-7LNZ9QEQ52&gtm=45je6cg1v9289472054za2"
+    ]
+   }
+  },
+  {
+   "name": "desktop no widget console errors during flow",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "desktop no uncaught page errors during flow",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "desktop Escape closes and returns launcher",
+   "pass": true,
+   "detail": {
+    "hidden": true,
+    "expanded": "false"
+   }
+  },
+  {
+   "name": "desktop /contact/: staged snippet is wired into the preview page",
+   "pass": true
+  },
+  {
+   "name": "desktop /contact/: launcher rendered",
+   "pass": true,
+   "detail": {
+    "x": 16,
+    "y": 862,
+    "w": 56,
+    "h": 56,
+    "bottom": 918,
+    "right": 72
+   }
+  },
+  {
+   "name": "desktop /contact/: launcher clear of CTAs with cookie banner showing",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "desktop /contact/: launcher clear of cookie + call/send dock",
+   "pass": true,
+   "detail": {
+    "dock": [],
+    "cookie": false,
+    "cookieRect": {
+     "x": 0,
+     "y": 930,
+     "w": 1440,
+     "h": 70,
+     "bottom": 1000,
+     "right": 1440
+    }
+   }
+  },
+  {
+   "name": "desktop /contact/: launcher is the top element at its centre",
+   "pass": true,
+   "detail": "hrp-chat-root-child"
+  },
+  {
+   "name": "desktop /contact/: launcher clear of CTAs after cookie hidden",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "desktop /contact/: launcher repositioned after cookie hidden",
+   "pass": true,
+   "detail": {
+    "before": 918,
+    "after": 984
+   }
+  },
+  {
+   "name": "desktop /contact/: launcher clear of CTAs at bottom of page",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "desktop /faq/: staged snippet is wired into the preview page",
+   "pass": true
+  },
+  {
+   "name": "desktop /faq/: launcher rendered",
+   "pass": true,
+   "detail": {
+    "x": 16,
+    "y": 862,
+    "w": 56,
+    "h": 56,
+    "bottom": 918,
+    "right": 72
+   }
+  },
+  {
+   "name": "desktop /faq/: launcher clear of CTAs with cookie banner showing",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "desktop /faq/: launcher clear of cookie + call/send dock",
+   "pass": true,
+   "detail": {
+    "dock": [],
+    "cookie": false,
+    "cookieRect": {
+     "x": 0,
+     "y": 930,
+     "w": 1440,
+     "h": 70,
+     "bottom": 1000,
+     "right": 1440
+    }
+   }
+  },
+  {
+   "name": "desktop /faq/: launcher is the top element at its centre",
+   "pass": true,
+   "detail": "hrp-chat-root-child"
+  },
+  {
+   "name": "desktop /faq/: launcher clear of CTAs after cookie hidden",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "desktop /faq/: launcher repositioned after cookie hidden",
+   "pass": true,
+   "detail": {
+    "before": 918,
+    "after": 984
+   }
+  },
+  {
+   "name": "desktop /faq/: launcher clear of CTAs at bottom of page",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "desktop /water-heater/: staged snippet is wired into the preview page",
+   "pass": true
+  },
+  {
+   "name": "desktop /water-heater/: launcher rendered",
+   "pass": true,
+   "detail": {
+    "x": 16,
+    "y": 862,
+    "w": 56,
+    "h": 56,
+    "bottom": 918,
+    "right": 72
+   }
+  },
+  {
+   "name": "desktop /water-heater/: launcher clear of CTAs with cookie banner showing",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "desktop /water-heater/: launcher clear of cookie + call/send dock",
+   "pass": true,
+   "detail": {
+    "dock": [],
+    "cookie": false,
+    "cookieRect": {
+     "x": 0,
+     "y": 930,
+     "w": 1440,
+     "h": 70,
+     "bottom": 1000,
+     "right": 1440
+    }
+   }
+  },
+  {
+   "name": "desktop /water-heater/: launcher is the top element at its centre",
+   "pass": true,
+   "detail": "hrp-chat-root-child"
+  },
+  {
+   "name": "desktop /water-heater/: launcher clear of CTAs after cookie hidden",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "desktop /water-heater/: launcher repositioned after cookie hidden",
+   "pass": true,
+   "detail": {
+    "before": 918,
+    "after": 984
+   }
+  },
+  {
+   "name": "desktop /water-heater/: launcher clear of CTAs at bottom of page",
+   "pass": true,
+   "detail": []
+  }
+ ],
+ "summary": {
+  "total": 94,
+  "passed": 94,
+  "failed": 0
+ }
+}

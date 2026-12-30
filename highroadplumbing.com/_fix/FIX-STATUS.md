@@ -74,6 +74,15 @@ I did not call `account_create_request`, `subscribe_request`, `credits_balance`,
 
 If there is no repo (the site is WordPress/Elementor), the same two changes are manual: (a) upload `llms.txt` to the website root; (b) change the Elementor/Astra page wrapper exactly as above in the Astra child theme. The local preview demonstrates the result.
 
+## Live chat staging (add-live-chat skill, 2026-12-30) — preview only
+
+- Folder: [`../_live-chat/README.md`](../_live-chat/README.md) · Approval list: [`../_live-chat/APPROVAL.md`](../_live-chat/APPROVAL.md)
+- SiteGlue MCP `stage_live_chat` (ownerApproved:false) returned **staged:true, live:false, provisioned:false, activated:false, sent:false, ownerApproved:false** — stagingId `e4908a1d-f981-4636-b4e7-83f3e252ff1b`, crawlId `a50654d4-e445-4df9-bd8b-565209706df8`.
+- Staged: 130 sourced answer entries (111 FAQPage Q&As from 22 live pages, 3 contact facts, 4 curated variants, 12 service starters), config, offline widget, embed snippet. All answers token-verified against visible page text.
+- Placement: bottom-left launcher, lifted above the CookieYes bar while visible. Rejected bottom-right above-dock positions after measured overlap with the existing call/send dock or the FAQ phone CTA at 390px.
+- Snippet wired into the **44 local preview pages only**. Not in the live WordPress/Astra theme. No live chat backend/provisioning; no lead capture, routing or delivery.
+- Verified 94/94 browser checks at 390×844 and 1440×1000 (`_live-chat/test-report.json`). Owner approval and SiteGlue owner verification are still required before any live change.
+
 ## Files
 
 - [proposed-llms.txt](proposed-llms.txt) — the exact file to add.

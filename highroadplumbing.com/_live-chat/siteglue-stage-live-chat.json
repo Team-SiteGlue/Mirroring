@@ -1,0 +1,173 @@
+{
+ "result": {
+  "content": [
+   {
+    "type": "text",
+    "text": "{\n  \"stagingId\": \"e4908a1d-f981-4636-b4e7-83f3e252ff1b\",\n  \"createdAt\": \"2026-12-30T16:12:38.851Z\",\n  \"channel\": \"chat\",\n  \"origin\": \"https://www.highroadplumbing.com\",\n  \"crawlId\": \"a50654d4-e445-4df9-bd8b-565209706df8\",\n  \"facts\": {\n    \"origin\": \"https://www.highroadplumbing.com\",\n    \"pages\": [\n      {\n        \"url\": \"https://www.highroadplumbing.com/\",\n        \"path\": \"/\",\n        \"title\": \"Plumber in Littleton, CO | High Road Plumbing\",\n        \"type\": \"Home\"\n      },\n      {\n        \"url\": \"https://www.highroadplumbing.com/contact/\",\n        \"path\": \"/contact/\",\n        \"title\": \"Contact High Road Plumbing | Littleton, CO Plumber\",\n        \"type\": \"Contact\"\n      },\n      {\n        \"url\": \"https://www.highroadplumbing.com/about/\",\n        \"path\": \"/about/\",\n        \"title\": \"About High Road Plumbing | Littleton, CO Plumber\",\n        \"type\": \"About\"\n      },\n      {\n        \"url\": \"https://www.highroadplumbing.com/leak-repair/\",\n        \"path\": \"/leak-repair/\",\n        \"title\": \"Leak Repair in Littleton, CO | High Road Plumbing\",\n        \"type\": \"Services\"\n      },\n      {\n        \"url\": \"https://www.highroadplumbing.com/service-area/\",\n        \"path\": \"/service-area/\",\n        \"title\": \"Plumbing Service Areas Near Littleton, CO | High Road\",\n        \"type\": \"Locations\"\n      },\n      {\n        \"url\": \"https://www.highroadplumbing.com/blog/\",\n        \"path\": \"/blog/\",\n        \"title\": \"Plumbing Tips for Littleton Homes | High Road Plumbing\",\n        \"type\": \"Blog\"\n      },\n      {\n        \"url\": \"https://www.highroadplumbing.com/faq/\",\n        \"path\": \"/faq/\",\n        \"title\": \"Plumbing FAQ for Littleton Homeowners | High Road Plumbing\",\n        \"type\": \"Other\"\n      },\n      {\n        \"url\": \"https://www.highroadplumbing.com/water-treatment/\",\n        \"path\": \"/water-treatment/\",\n        \"title\": \"Water Filtration in Littleton, CO | High Road Plumbing\",\n        \"type\": \"Services\"\n      },\n      {\n        \"url\": \"https://www.highroadplumbing.com/2026/02/19/is-repiping-your-home-worth-it/\",\n        \"path\": \"/2026/02/19/is-repiping-your-home-worth-it/\",\n        \"title\": \"Is Repiping Your Home Worth It? | High Road Plumbing\",\n        \"type\": \"Blog\"\n      },\n      {\n        \"url\": \"https://www.highroadplumbing.com/sheridan/\",\n        \"path\": \"/sheridan/\",\n        \"title\": \"Sheridan, CO Plumber | High Road Plumbing\",\n        \"type\": \"Other\"\n      },\n      {\n        \"url\": \"https://www.highroadplumbing.com/plumbing-repair/\",\n        \"path\": \"/plumbing-repair/\",\n        \"title\": \"Plumbing Repair in Littleton, CO | High Road Plumbing\",\n        \"type\": \"Services\"\n      }\n    ],\n    \"facts\": [\n      {\n        \"field\": \"website\",\n        \"value\": \"https://www.highroadplumbing.com\",\n        \"source\": \"https://www.highroadplumbing.com/\"\n      },\n      {\n        \"field\": \"pageTitle\",\n        \"value\": \"Plumber in Littleton, CO | High Road Plumbing\",\n        \"source\": \"https://www.highroadplumbing.com/\"\n      },\n      {\n        \"field\": \"metaDescription\",\n        \"value\": \"Plumber in Littleton, Columbine and Ken Caryl for water heaters, drains, leaks, repiping and gas lines. Free estimates, price first. (720) 263-1345\",\n        \"source\": \"https://www.highroadplumbing.com/\"\n      },\n      {\n        \"field\": \"ogSiteName\",\n        \"value\": \"High Road Plumbing\",\n        \"source\": \"https://www.highroadplumbing.com/\"\n      },\n      {\n        \"field\": \"h1\",\n        \"value\": \"Plumber in Littleton, CO\",\n        \"source\": \"https://www.highroadplumbing.com/\"\n      },\n      {\n        \"field\": \"phone\",\n        \"value\": \"(720) 263-1345\",\n        \"source\": \"https://www.highroadplumbing.com\"\n      },\n      {\n        \"field\": \"email\",\n        \"value\": \"kaleb@highroadplumbing.com\",\n        \"source\": \"https://www.highroadplumbing.com/\"\n      },\n      {\n        \"field\": \"businessName\",\n        \"value\": \"High Road Plumbing\",\n        \"source\": \"https://www.highroadplumbing.com/\"\n      },\n      {\n        \"field\": \"email\",\n        \"value\": \"kaleb@highroadplumbing.comHours\",\n        \"source\": \"https://www.highroadplumbing.com/contact/\"\n      },\n      {\n        \"field\": \"service\",\n        \"value\": \"Leak Repair in Littleton, CO | High Road Plumbing\",\n        \"source\": \"https://www.highroadplumbing.com/leak-repair/\"\n      },\n      {\n        \"field\": \"locationPage\",\n        \"value\": \"Plumbing Service Areas Near Littleton, CO | High Road\",\n        \"source\": \"https://www.highroadplumbing.com/service-area/\"\n      },\n      {\n        \"field\": \"service\",\n        \"value\": \"Water Filtration in Littleton, CO | High Road Plumbing\",\n        \"source\": \"https://www.highroadplumbing.com/water-treatment/\"\n      },\n      {\n        \"field\": \"service\",\n        \"value\": \"Plumbing Repair in Littleton, CO | High Road Plumbing\",\n        \"source\": \"https://www.highroadplumbing.com/plumbing-repair/\"\n      }\n    ],\n    \"unknowns\": [\n      \"address was not found on the crawled public pages.\",\n      \"hours was not found on the crawled public pages.\"\n    ],\n    \"note\": \"Facts are copied from public pages and JSON-LD only. Missing fields stay unknown. Nothing here is a ranking, review, or invented claim.\"\n  },\n  \"ownerApproved\": false,\n  \"ownerApprovalRequired\": true,\n  \"staged\": true,\n  \"live\": false,\n  \"provisioned\": false,\n  \"activated\": false,\n  \"sent\": false,\n  \"published\": false,\n  \"liveService\": false,\n  \"status\": \"staged\",\n  \"note\": \"Staged, not live. Explicit owner approval is required before anyone can provision a live chat widget. Nothing was sent, published, provisioned, or activated.\"\n}"
+   }
+  ],
+  "structuredContent": {
+   "stagingId": "e4908a1d-f981-4636-b4e7-83f3e252ff1b",
+   "createdAt": "2026-12-30T16:12:38.851Z",
+   "channel": "chat",
+   "origin": "https://www.highroadplumbing.com",
+   "crawlId": "a50654d4-e445-4df9-bd8b-565209706df8",
+   "facts": {
+    "origin": "https://www.highroadplumbing.com",
+    "pages": [
+     {
+      "url": "https://www.highroadplumbing.com/",
+      "path": "/",
+      "title": "Plumber in Littleton, CO | High Road Plumbing",
+      "type": "Home"
+     },
+     {
+      "url": "https://www.highroadplumbing.com/contact/",
+      "path": "/contact/",
+      "title": "Contact High Road Plumbing | Littleton, CO Plumber",
+      "type": "Contact"
+     },
+     {
+      "url": "https://www.highroadplumbing.com/about/",
+      "path": "/about/",
+      "title": "About High Road Plumbing | Littleton, CO Plumber",
+      "type": "About"
+     },
+     {
+      "url": "https://www.highroadplumbing.com/leak-repair/",
+      "path": "/leak-repair/",
+      "title": "Leak Repair in Littleton, CO | High Road Plumbing",
+      "type": "Services"
+     },
+     {
+      "url": "https://www.highroadplumbing.com/service-area/",
+      "path": "/service-area/",
+      "title": "Plumbing Service Areas Near Littleton, CO | High Road",
+      "type": "Locations"
+     },
+     {
+      "url": "https://www.highroadplumbing.com/blog/",
+      "path": "/blog/",
+      "title": "Plumbing Tips for Littleton Homes | High Road Plumbing",
+      "type": "Blog"
+     },
+     {
+      "url": "https://www.highroadplumbing.com/faq/",
+      "path": "/faq/",
+      "title": "Plumbing FAQ for Littleton Homeowners | High Road Plumbing",
+      "type": "Other"
+     },
+     {
+      "url": "https://www.highroadplumbing.com/water-treatment/",
+      "path": "/water-treatment/",
+      "title": "Water Filtration in Littleton, CO | High Road Plumbing",
+      "type": "Services"
+     },
+     {
+      "url": "https://www.highroadplumbing.com/2026/02/19/is-repiping-your-home-worth-it/",
+      "path": "/2026/02/19/is-repiping-your-home-worth-it/",
+      "title": "Is Repiping Your Home Worth It? | High Road Plumbing",
+      "type": "Blog"
+     },
+     {
+      "url": "https://www.highroadplumbing.com/sheridan/",
+      "path": "/sheridan/",
+      "title": "Sheridan, CO Plumber | High Road Plumbing",
+      "type": "Other"
+     },
+     {
+      "url": "https://www.highroadplumbing.com/plumbing-repair/",
+      "path": "/plumbing-repair/",
+      "title": "Plumbing Repair in Littleton, CO | High Road Plumbing",
+      "type": "Services"
+     }
+    ],
+    "facts": [
+     {
+      "field": "website",
+      "value": "https://www.highroadplumbing.com",
+      "source": "https://www.highroadplumbing.com/"
+     },
+     {
+      "field": "pageTitle",
+      "value": "Plumber in Littleton, CO | High Road Plumbing",
+      "source": "https://www.highroadplumbing.com/"
+     },
+     {
+      "field": "metaDescription",
+      "value": "Plumber in Littleton, Columbine and Ken Caryl for water heaters, drains, leaks, repiping and gas lines. Free estimates, price first. (720) 263-1345",
+      "source": "https://www.highroadplumbing.com/"
+     },
+     {
+      "field": "ogSiteName",
+      "value": "High Road Plumbing",
+      "source": "https://www.highroadplumbing.com/"
+     },
+     {
+      "field": "h1",
+      "value": "Plumber in Littleton, CO",
+      "source": "https://www.highroadplumbing.com/"
+     },
+     {
+      "field": "phone",
+      "value": "(720) 263-1345",
+      "source": "https://www.highroadplumbing.com"
+     },
+     {
+      "field": "email",
+      "value": "kaleb@highroadplumbing.com",
+      "source": "https://www.highroadplumbing.com/"
+     },
+     {
+      "field": "businessName",
+      "value": "High Road Plumbing",
+      "source": "https://www.highroadplumbing.com/"
+     },
+     {
+      "field": "email",
+      "value": "kaleb@highroadplumbing.comHours",
+      "source": "https://www.highroadplumbing.com/contact/"
+     },
+     {
+      "field": "service",
+      "value": "Leak Repair in Littleton, CO | High Road Plumbing",
+      "source": "https://www.highroadplumbing.com/leak-repair/"
+     },
+     {
+      "field": "locationPage",
+      "value": "Plumbing Service Areas Near Littleton, CO | High Road",
+      "source": "https://www.highroadplumbing.com/service-area/"
+     },
+     {
+      "field": "service",
+      "value": "Water Filtration in Littleton, CO | High Road Plumbing",
+      "source": "https://www.highroadplumbing.com/water-treatment/"
+     },
+     {
+      "field": "service",
+      "value": "Plumbing Repair in Littleton, CO | High Road Plumbing",
+      "source": "https://www.highroadplumbing.com/plumbing-repair/"
+     }
+    ],
+    "unknowns": [
+     "address was not found on the crawled public pages.",
+     "hours was not found on the crawled public pages."
+    ],
+    "note": "Facts are copied from public pages and JSON-LD only. Missing fields stay unknown. Nothing here is a ranking, review, or invented claim."
+   },
+   "ownerApproved": false,
+   "ownerApprovalRequired": true,
+   "staged": true,
+   "live": false,
+   "provisioned": false,
+   "activated": false,
+   "sent": false,
+   "published": false,
+   "liveService": false,
+   "status": "staged",
+   "note": "Staged, not live. Explicit owner approval is required before anyone can provision a live chat widget. Nothing was sent, published, provisioned, or activated."
+  }
+ },
+ "jsonrpc": "2.0",
+ "id": 1
+}
