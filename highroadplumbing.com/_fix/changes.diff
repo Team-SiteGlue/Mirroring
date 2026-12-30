@@ -1,0 +1,28 @@
+# High Road Plumbing — proposed fixes (not applied to a repo or the live site)
+# 2026-12-30
+
+# 1) Add a text file at the website root.
+#    Source: fix/proposed-llms.txt
+#    Destination: https://www.highroadplumbing.com/llms.txt
+#    44 verified page links + sitemap link. No invented facts.
+
+# 2) Add the missing main landmark in the Astra child theme page template.
+#    Apply only where the content currently has no <main>; the 13 blog posts
+#    already contain <main id="main" class="site-main"> and must not be double-wrapped.
+#
+#    In the template that currently emits:
+#
+- <div id="content" class="site-content">
++ <main id="content" class="site-content">
+#
+#    and its matching closing tag:
+#
+- </div><!-- #content -->
++ </main><!-- #content -->
+
+# Expected result across the 44 sitemap pages:
+#   before: 13 pages with a main landmark, 31 without
+#   after:  44 pages with exactly one main landmark
+#
+# Local verification (44-page preview): 44/44 main landmarks, 44/44 noindex, forms disabled, no Housecall Pro requests.
+# Live site untouched. Owner verification / repo connection and production approval still required.

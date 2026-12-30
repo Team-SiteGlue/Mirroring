@@ -1,0 +1,68 @@
+{
+ "home-desktop": {
+  "status": 200,
+  "metrics": {
+   "h1": 1,
+   "h2": 27,
+   "main": 1,
+   "noindex": "noindex, nofollow",
+   "hcpIframeHasData": false,
+   "hcpIframeSrc": null,
+   "banner": true,
+   "loadingText": false,
+   "disabledText": true
+  },
+  "housecallRequests": 0,
+  "bad": [
+   {
+    "status": 404,
+    "url": "http://127.0.0.1:4784/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a7217bd39b6ec703"
+   }
+  ],
+  "consoleErrors": 1
+ },
+ "contact-mobile": {
+  "status": 200,
+  "metrics": {
+   "h1": 1,
+   "h2": 6,
+   "main": 1,
+   "noindex": "noindex, nofollow",
+   "hcpIframeHasData": false,
+   "hcpIframeSrc": null,
+   "banner": true,
+   "loadingText": false,
+   "disabledText": true
+  },
+  "housecallRequests": 0,
+  "bad": [
+   {
+    "status": 404,
+    "url": "http://127.0.0.1:4784/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a7217c24ba3b2d54"
+   }
+  ],
+  "consoleErrors": 1
+ },
+ "blog-post": {
+  "status": 200,
+  "metrics": {
+   "h1": 1,
+   "h2": 9,
+   "main": 1,
+   "noindex": "noindex, nofollow",
+   "hcpIframeHasData": false,
+   "hcpIframeSrc": null,
+   "banner": true,
+   "loadingText": false,
+   "disabledText": false
+  },
+  "housecallRequests": 0,
+  "bad": [
+   {
+    "status": 404,
+    "url": "http://127.0.0.1:4784/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a7217c125fc1e777"
+   }
+  ],
+  "consoleErrors": 1
+ }
+}

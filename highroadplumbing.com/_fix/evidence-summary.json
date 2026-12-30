@@ -1,0 +1,202 @@
+{
+ "target": "https://www.highroadplumbing.com/",
+ "audited_at": "2026-12-30T06:51:56-07:00",
+ "skill": {
+  "name": "audit-my-website",
+  "version": "Version 4, 2026-12-29",
+  "content_sha256": "a155ba5967dfa2d44ecc76c8b9983e043fe144917d76381d984075ae039e8795"
+ },
+ "mcp": {
+  "endpoint": "https://mcp.siteglue.team/mcp",
+  "crawl_id": "281eca97-14b9-4109-99d3-960f3ece86c5",
+  "crawled_at": "2026-12-30T13:44:53.994Z"
+ },
+ "coverage": {
+  "sitemap_urls": 44,
+  "mcp_crawl_pages": 11,
+  "live_pages_fetched": 44,
+  "all_live_http_200": true
+ },
+ "scores": {
+  "note": "SiteGlue presence-check scores from crawled HTML; not ranking, traffic, or Core Web Vitals measurements.",
+  "ARO": 67,
+  "AEO": 100,
+  "SEO": 100,
+  "CRO": 80
+ },
+ "checks": {
+  "ARO": {
+   "passed": 4,
+   "total": 6,
+   "failing": [
+    "llms.txt file",
+    "Main content landmark"
+   ]
+  },
+  "AEO": {
+   "passed": 4,
+   "total": 4,
+   "failing": []
+  },
+  "SEO": {
+   "passed": 6,
+   "total": 6,
+   "failing": []
+  },
+  "CRO": {
+   "passed": 4,
+   "total": 5,
+   "failing": [
+    "Contact or booking form"
+   ]
+  }
+ },
+ "live_checks": {
+  "pages_200_percent": 100,
+  "pages_with_exactly_one_h1": 44,
+  "pages_with_main": 13,
+  "pages_without_main": 31,
+  "pages_with_plumber_jsonld": 44,
+  "distinct_plumber_jsonld_blocks": 1,
+  "pages_with_faqpage": 22,
+  "pages_with_tel_links": 44,
+  "pages_with_hcp_iframe": 44,
+  "duplicate_titles": 0,
+  "duplicate_descriptions": 0,
+  "canonical_self_referencing": 44,
+  "page_titles_all_unique_max_len": 58,
+  "meta_description_len_range": [
+   141,
+   154
+  ],
+  "img_total": 459,
+  "img_empty_alt": 293,
+  "img_missing_alt_attribute": 0,
+  "sitemap_urls": 44,
+  "sitemap_posts": 13,
+  "sitemap_pages": 31,
+  "sitemap_urls_with_http_200": 44,
+  "internal_links_not_in_sitemap": 0,
+  "robots_crawl_delay": "10",
+  "https": true,
+  "internal_link_targets_not_in_sitemap": 0,
+  "sitemap_urls_without_internal_inlinks": [
+   "https://www.highroadplumbing.com/ada-compliance/"
+  ],
+  "internal_link_sources_scanned": 44
+ },
+ "required_facts": {
+  "address": "7345 S Pierce St, Suite 100C, Littleton, CO 80128",
+  "address_evidence": "Visible on /contact/ ('Our office is at ...') and in the footer of all 44 pages. Matches the Plumber JSON-LD PostalAddress.",
+  "phone_display": "(720) 263-1345",
+  "phone_tel_href": "tel:+17202631345",
+  "phone_decoded": "+1 720 263 1345",
+  "phone_evidence": "All 44 pages. JSON-LD telephone: +1-720-263-1345. Also one contextual Xcel Energy number 800-895-2999 on /gas-lines/ only.",
+  "homepage_heading": "Plumber in Littleton, CO",
+  "homepage_h1_count": 1,
+  "homepage_h2_count": 23,
+  "hours": "Mon to Fri 8 to 6, Sat 9 to 3, closed Sunday (footer, 44/44 pages); Monday to Friday 8 AM to 6 PM, Saturday 9 AM to 3 PM, closed Sunday (/contact/)",
+  "opening_hours_jsonld": "Mon-Fri 08:00-18:00; Sat 09:00-15:00; Sunday omitted (visible text says closed Sunday)",
+  "social_profiles": [
+   "https://www.google.com/maps?cid=12674841727828887819",
+   "https://www.thumbtack.com/co/littleton/affordable-plumbing-services/high-road-plumbing/service/451243504624451595"
+  ],
+  "social_evidence": "Both URLs are in Plumber sameAs on all 44 pages. The Google Maps CID is also the href behind 'Read our Google reviews' (44/44). No Facebook/Instagram/LinkedIn/X/YouTube business profiles found; no share endpoints in sameAs.",
+  "llms_txt": "missing (HTTP 404; status missing; no llms.txt links to report)",
+  "homepage_headings_served_html": {
+   "h1": 1,
+   "h2": 23,
+   "h3": 0,
+   "h4": 0
+  }
+ },
+ "mcp_corrections": [
+  "extract_business_facts said address and hours were unknown; both are visible on /contact/ and in the footer of all 44 pages.",
+  "structured_data_guidance recommended an Organization block with no address or hours; do not use it as-is. The site's existing Plumber block (44/44, identical) already has address, telephone, hours, sameAs and credentials.",
+  "run_site_audit said 'Business structured data' 2 of 11 pages. Live HTML shows the identical Plumber JSON-LD block on 44/44 pages, so the count is not reliable.",
+  "run_site_audit said 'Contact or booking form' 0 of 11 pages. Rendered Chrome shows the Housecall Pro iframe form loads on /, /contact/ and /about/ (desktop and mobile). All 44 served pages contain iframe#hcp-lead-iframe with data-hrp-src; JS sets src on load/scroll/interaction.",
+  "run_site_audit said Main content landmark 1 of 11 pages; confirmed as 13/44 live (all 13 blog posts) and 31/44 missing.",
+  "run_site_audit CRO score 80 depends on the false-negative form check."
+ ],
+ "rendered_form": {
+  "iframe_src": "https://book.housecallpro.com/lead-form/High-Road-Plumbing/0165a05c7bd944a290028acfb2c3443b",
+  "frames_checked": [
+   "home desktop",
+   "contact mobile"
+  ],
+  "fields": [
+   "First name",
+   "Last name",
+   "Phone number",
+   "Service details",
+   "How urgent is your request?",
+   "Upload pic",
+   "consent checkbox",
+   "Contact us button"
+  ],
+  "submitted": false
+ },
+ "plans": {
+  "source": "plan_quote MCP tool",
+  "currency": "USD",
+  "plans": [
+   {
+    "name": "Basic",
+    "priceMonthly": 49,
+    "setupFee": 199,
+    "creditsMonthly": 100
+   },
+   {
+    "name": "Sticky",
+    "priceMonthly": 199,
+    "setupFee": 299,
+    "creditsMonthly": 500
+   },
+   {
+    "name": "Ultra Bond",
+    "priceMonthly": 399,
+    "setupFee": 499,
+    "creditsMonthly": 1500
+   }
+  ],
+  "billing": false,
+  "checkout": false,
+  "note": "Quote only. No charge or subscription started."
+ },
+ "roi": {
+  "status": "not calculated",
+  "missing": [
+   "customer value",
+   "close rate",
+   "volume",
+   "conversion rate"
+  ],
+  "note": "Owner did not supply the four required real inputs. roi_calculate was not called; defaults not used."
+ },
+ "limits": [
+  "SiteGlue free crawl returned 11 of 44 sitemap URLs; I independently fetched all 44 for live HTML checks.",
+  "Field Core Web Vitals not obtained: PageSpeed Insights API returned HTTP 429 quota. One unthrottled headless-Chrome lab run only.",
+  "No form submission: delivery of the Housecall Pro form is unverified.",
+  "No credentials, no writes to the customer site, no outbound messages, no paid actions."
+ ],
+ "lab_vitals": {
+  "home-mobile": {
+   "lcp_ms": 2076,
+   "cls": 0.0004707282331184535,
+   "fcp_ms": 2076,
+   "ttfb_ms": 145.3,
+   "long_tasks": 1,
+   "resources": 72,
+   "transfer_bytes": 980068
+  },
+  "home-desktop": {
+   "lcp_ms": 824,
+   "cls": 0.08089630608452691,
+   "fcp_ms": 824,
+   "ttfb_ms": 157.4,
+   "long_tasks": 0,
+   "resources": 74,
+   "transfer_bytes": 1225103
+  }
+ }
+}
