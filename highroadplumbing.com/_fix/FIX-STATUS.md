@@ -52,20 +52,24 @@ The only console error in the local preview is a 404 for the copied Cloudflare c
 
 I did not call `account_create_request`, `subscribe_request`, `credits_balance`, or any paid/billing tool. No charge, subscription, outbound message, or live change was made. The “publish” fields in all tool results were effectively false (the actions were refused before staging).
 
-## Owner repo supplied: `https://github.com/Team-SiteGlue/Mirroring`
+## Owner repo: branch pushed
 
-- Repo metadata (public GitHub API): **public, empty, created 2026-12-30T14:09:37Z**, default branch `main`, no commits/branches at the time checked. Description: “Mirrored sites”.
-- Cloned it locally to `/Users/jimwanek/Documents/deepseek-harness/default-workspace/mirroring-repo`.
-- Created branch **`fix/highroadplumbing-audit`** with commit **`4fb0a92`** (plus a docs follow-up commit): the 44-page preview in `highroadplumbing.com/` plus its `llms.txt`, the audit, and `_fix/` evidence. Root `README.md` explains the staged changes.
-- **Push failed: `remote: Permission to Team-SiteGlue/Mirroring.git denied to EasyGPTBuilders` (HTTP 403).** The local GitHub identity is `EasyGPTBuilders`. A GitHub API probe confirmed the existing credential is read-only for repo contents: `POST .../git/blobs` → `403 Resource not accessible by personal access token` (`accepted contents=write`). No token or credential value was printed or placed in chat.
-- So the commit is local-only. A portable copy is [highroadplumbing-audit.bundle](highroadplumbing-audit.bundle) (git bundle of the branch).
-
-**What is needed:** add `EasyGPTBuilders` as a collaborator with write access to `Team-SiteGlue/Mirroring` (or use a token/connection that has contents:write), then I can push `fix/highroadplumbing-audit`. I can alternatively prepare a PR from a fork if you prefer.
+- Repo: `https://github.com/Team-SiteGlue/Mirroring` — public, was empty when cloned, default branch `main`.
+- Local clone: `/Users/jimwanek/Documents/deepseek-harness/default-workspace/mirroring-repo`.
+- After the owner granted “done”, the HTTPS token still returned 403. The machine's GitHub **SSH key** authenticated as `EasyGPTBuilders` and **the push succeeded**:
+  - Branch: **`fix/highroadplumbing-audit`**
+  - View: https://github.com/Team-SiteGlue/Mirroring/tree/fix/highroadplumbing-audit
+  - Contents: the 44-page `highroadplumbing.com/` preview, its `llms.txt`, `README.md`, and `_fix/` evidence (audit, status, change summary, counts).
+  - GitHub API confirms branch + `README.md`, `highroadplumbing.com/llms.txt`, and `highroadplumbing.com/_fix/FIX-STATUS.md` are present.
+- The branch is **not** on `main`; nothing merged. The repo's `main` was still empty, so there is no base commit for a conventional PR. Review the branch diff directly.
+- No token/credential value was printed or placed in chat. SiteGlue `repo_connect`/`fix_propose` still refuse: owner OAuth is not configured (same gate as before).
+- This is the **static preview** branch, not the WordPress theme source. The real-site theme files still need their own repo or WordPress access.
 
 ## To finish on the real site
 
-1. **Provide the owner GitHub repository URL** (for the site code). Then I can call `repo_connect` with it, apply the two approved changes on a branch, run the theme/build checks, and give you the reviewed diff. `repo_connect` records a pending request; it is not a live connection.
-2. **Or SiteGlue owner verification:** the MCP server reports owner OAuth is not configured for this account. Connect/verify the owner through SiteGlue (or your own authenticated SiteGlue MCP connection) so `mirror_start`, `fix_propose`, `preview_deploy`, and `publish_subdomain` can stage a preview.
+1. **Review the pushed branch** at https://github.com/Team-SiteGlue/Mirroring/tree/fix/highroadplumbing-audit (or locally at http://127.0.0.1:4784/).
+2. **To apply the changes to the real site I still need the actual theme source repository (Astra child theme) or WordPress editing access.** The Mirroring repo holds the static preview, not the WordPress codebase. With that I can make the same two changes in a branch and run theme/build checks.
+3. **SiteGlue owner verification is still needed for MCP preview/publish tools.** The MCP server reports owner OAuth is not configured for this account, so `mirror_start`, `fix_propose`, `preview_deploy`, and `publish_subdomain` still refuse.
 3. **Production/cutover is a separate approval.** Nothing here authorizes a publish, deploy, DNS change, or cutover. Ownership must be verified first.
 
 If there is no repo (the site is WordPress/Elementor), the same two changes are manual: (a) upload `llms.txt` to the website root; (b) change the Elementor/Astra page wrapper exactly as above in the Astra child theme. The local preview demonstrates the result.
